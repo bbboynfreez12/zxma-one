@@ -1,0 +1,92 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWPF>true</UseWPF>
+    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <SupportedOSPlatformVersion>7.0</SupportedOSPlatformVersion>
+	<PublishSingleFile>true</PublishSingleFile>
+	<ApplicationManifest>app.manifest</ApplicationManifest>
+    <GenerateResourceUsePreserializedResources>true</GenerateResourceUsePreserializedResources>
+    <StartupObject>zxmapper.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Button-PNG-Image-Background.png" />
+    <None Remove="ChatGPT Image Apr 12, 2025, 06_32_24 PM.png" />
+    <None Remove="down.png" />
+    <None Remove="images %284%29.jpeg" />
+    <None Remove="images %285%29.jpeg" />
+    <None Remove="l.png" />
+    <None Remove="png-clipart-xbox-360-icons-a-button-green-plastic-button.png" />
+    <None Remove="png-transparent-playstation-4-playstation-controller-push-button-button-electronics-playstation-4-game-controllers-thumbnail.png" />
+    <None Remove="r.png" />
+    <None Remove="up.png" />
+    <None Remove="xbox-5162428_1920.png" />
+    <None Remove="Xbox_button_B.svg.png" />
+    <None Remove="Xbox_button_X.svg.png" />
+    <None Remove="Xbox_button_Y.svg.png" />
+    <None Remove="Xbox_Left_stick_button.svg.png" />
+    <None Remove="Xbox_Right_stick_button.svg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Costura.Fody" Version="5.7.0" />
+    <PackageReference Include="InputInterceptor" Version="2.2.1" />
+    <PackageReference Include="Nefarius.ViGEm.Client" Version="1.21.256" />
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+    <PackageReference Include="System.Runtime.Serialization.Json" Version="4.3.0" />
+    <PackageReference Include="System.Resources.Extensions" Version="7.0.0" />
+    <PackageReference Include="System.Text.Json" Version="9.0.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Update="Properties\Settings.Designer.cs">
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Management" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="interception.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Button-PNG-Image-Background.png" />
+    <Resource Include="ChatGPT Image Apr 12, 2025, 06_32_24 PM.png" />
+    <Resource Include="down.png" />
+    <Resource Include="images (4).jpeg" />
+    <Resource Include="images (5).jpeg" />
+    <Resource Include="l.png" />
+    <Resource Include="png-clipart-xbox-360-icons-a-button-green-plastic-button.png" />
+    <Resource Include="png-transparent-playstation-4-playstation-controller-push-button-button-electronics-playstation-4-game-controllers-thumbnail.png" />
+    <Resource Include="r.png" />
+    <Resource Include="up.png" />
+    <Resource Include="xbox-5162428_1920.png" />
+    <Resource Include="Xbox_button_B.svg.png" />
+    <Resource Include="Xbox_button_X.svg.png" />
+    <Resource Include="Xbox_button_Y.svg.png" />
+    <Resource Include="Xbox_Left_stick_button.svg.png" />
+    <Resource Include="Xbox_Right_stick_button.svg.png" />
+  </ItemGroup>
+</Project>

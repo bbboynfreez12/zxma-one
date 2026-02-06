@@ -1,0 +1,869 @@
+using Nefarius.ViGEm.Client.Targets.Xbox360;
+using Nefarius.ViGEm.Client.Targets;
+using Nefarius.ViGEm.Client;
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using static interceptioncs;
+using System.Reflection;
+using System.IO;
+using System.Windows.Input;
+using System.Windows.Controls;
+using System.Runtime.InteropServices;
+
+
+namespace zxmapper
+{
+    public static class ScanCodes
+    {
+        // === Basic Movement Keys ===
+        // Used for movement (WASD equivalent)
+        public static int FORWARD { get; set; } = 0x11;   // W key
+        public static int LEFT { get; set; } = 0x1E;      // A key
+        public static int BACKWARDS { get; set; } = 0x1F; // S key
+        public static int RIGHT { get; set; } = 0x20;     // D key
+        
+        // === Controller Face Buttons ===
+        // Maps to A, B, X, Y on Xbox controller
+        public static int ABUTTON { get; set; } = 0x25;   // K key
+        public static int BBUTTON { get; set; } = 0x18;   // O key
+        public static int XBUTTON { get; set; } = 0x26;   // L key
+        public static int YBUTTON { get; set; } = 0x17;   // I key
+        
+        // === Controller Bumpers and Triggers ===
+        public static int LB { get; set; } = 0x23;        // H key
+        public static int RB { get; set; } = 0x15;        // Y key
+        public static int LT { get; set; } = 0x24;        // J key
+        public static int RT { get; set; } = 0x16;        // U key
+        
+        // === Controller Stick Buttons ===
+        public static int LSB { get; set; } = 0x06;       // Z key
+        public static int RSB { get; set; } = 0x14;       // T key
+        
+        // === D-Pad Directions ===
+        public static int DPAD_UP { get; set; } = 0x0C;   // - key
+        public static int DPAD_DOWN { get; set; } = 0x0D; // = key
+        public static int DPAD_LEFT { get; set; } = 0x1A; // [ key
+        public static int DPAD_RIGHT { get; set; } = 0x1B; // ] key
+        
+        // === Menu Buttons ===
+        public static int BACK { get; set; } = 0x19;     // P key
+        public static int START { get; set; } = 0x2C;    // Z key
+        
+        // === Mouse Button Toggle (Essential) ===
+        public static int TOGGLE { get; set; } = 0x100;   // Toggle functionality
+        
+        // === System Keys (Essential for CTRL+ALT+DELETE functionality) ===
+        public static int CTRL { get; set; } = 0x1D;      // Ctrl key
+        public static int ALT { get; set; } = 0x38;       // Alt key
+        public static int DELETE { get; set; } = 0x53;    // Delete key
+
+        // === Additional Game Actions ===
+        public static int RELOAD { get; set; } = 0x13;    // R key
+        public static int XBUTTON5 { get; set; } = 0x05;  // M key
+    }
+    internal class Mapper
+    {
+        private ViGEmClient _client;
+        private IXbox360Controller _controller;
+
+        private IntPtr _interceptionContext;
+        private int device;
+        private Stroke stroke;
+        public bool _locked = false;
+        private bool _southpaw;
+        private bool _isContextBindedToMouse;
+
+        enum DirectionStateX
+        {
+            None,
+            Left,
+            Right
+        }
+        enum DirectionStateY
+        {
+            None,
+            Up,
+            Down
+        }
+        private DirectionStateX _lastDirectionX = DirectionStateX.None;
+        private DirectionStateY _lastDirectionY = DirectionStateY.None;
+
+        // Reduce mouse reset delay from 15ms to 5ms for more responsive controller feel
+        private int mouseResetDelay = 3;
+
+        private double sensX;
+        private double sensY;
+        private double expFactor;
+        private double scaleFactor;
+
+        // Enhanced smoothing values for stronger aim assist specifically tuned for Warzone
+        private const int smoothing = 8; // Increased for stronger aim assist
+        private int smoothIndex = 0;
+        private double[] smoothedX = new double[smoothing];
+        private double[] smoothedY = new double[smoothing];
+        // Increased cap factor for more responsive aiming while maintaining precision
+        private int capFactor = 350; // Higher cap for faster turning in Warzone
+        
+        // Advanced aimbot-like parameters with headshot targeting
+        private bool _warzoneAimAssistEnabled = true;
+        private double _aimAssistStrength = 2.5; // Maximum strength for aimbot-like behavior
+        private double _aimAssistSlowdownFactor = 0.4; // Extreme slowdown when on target
+        private double _aimAssistSnapFactor = 1.8; // Strong snap-to-target for aimbot effect
+        private bool _headshotTargeting = true; // Enable vertical offset for headshot targeting
+        private double _verticalOffset = -0.15; // Negative offset aims higher (towards head)
+
+        Xbox360Axis currAxisMoveX = Xbox360Axis.LeftThumbX;
+        Xbox360Axis currAxisMoveY = Xbox360Axis.LeftThumbY;
+        Xbox360Axis currAxisMouseX = Xbox360Axis.RightThumbX;
+        Xbox360Axis currAxisMouseY = Xbox360Axis.RightThumbY;
+
+        private DateTime _lastMouseMoveTime = DateTime.Now;
+
+        KeyStroke _currKeystroke;
+
+        private int _keyboardDevice;
+        private bool firstTimeSetup = true;
+
+
+        // Fitlers
+        ushort mouseFilterInit = (ushort)(FilterMouseState.All | FilterMouseState.MouseWheel);
+
+        ushort keyboardFilterInit = (ushort)(FilterKeyState.All);
+
+        private Action _leftMouseBinding = Action.RT;  // Default: Left Mouse -> Right Trigger
+        private Action _rightMouseBinding = Action.LT; // Default: Right Mouse -> Left Trigger
+        private Action _middleMouseBinding = Action.None; // Default: Middle Mouse -> None
+
+        // Public properties to access mouse bindings
+        public Action LeftMouseBinding 
+        { 
+            get { return _leftMouseBinding; }
+            private set { _leftMouseBinding = value; }
+        }
+
+        public Action RightMouseBinding
+        {
+            get { return _rightMouseBinding; }
+            private set { _rightMouseBinding = value; }
+        }
+
+        public Action MiddleMouseBinding
+        {
+            get { return _middleMouseBinding; }
+            private set { _middleMouseBinding = value; }
+        }
+
+        private Dictionary<Button, Action> buttonToActionMap = new Dictionary<Button, Action>();
+       
+
+        public Mapper()
+        {
+            // Set optimized values for aimbot-like behavior
+            sensX = 25; // Very low for extreme precision with aimbot-like assist
+            sensY = 20; // Even lower vertical sensitivity for better headshot targeting
+            expFactor = 50; // Very low for extreme precision when tracking
+            scaleFactor = 90; // Higher for faster initial target acquisition
+
+            LoadConfiguration("config.zxm");
+            Initialize();
+        }
+        public void Initialize()
+        {
+            InitializeVigem();
+            InitializeInterception();
+            SetMapperAxis();
+
+            Task.Run(() => zxmapperTask());
+            Task.Run(() => CheckForMouseInactivity());
+        }
+        
+        public void CheckForMouseInactivity()
+        {
+            while (true)
+            {
+                // Lower delay for checking mouse inactivity
+                if (((DateTime.Now - _lastMouseMoveTime).TotalMilliseconds > mouseResetDelay))
+                {
+                    _controller.SetAxisValue(currAxisMouseX, 0);
+                    if (!_leftMouseDown)
+                    {
+                        _controller.SetAxisValue(currAxisMouseY, 0);
+                    }
+                }
+                // Reduced wait time for more responsive reset
+                Task.Delay(1).Wait();
+            }
+        }
+
+        private void InitializeVigem()
+        {
+            _client = new ViGEmClient();
+            _controller = _client.CreateXbox360Controller();
+            _controller.Connect();
+        }
+
+        private void InitializeInterception()
+        {
+            string dllPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "interception.dll");
+            if (!File.Exists(dllPath))
+            {
+                throw new FileNotFoundException("interception.dll not found. Please ensure it's in the same directory as the executable.");
+            }
+
+            try
+            {
+                _interceptionContext = interception_create_context();
+                
+                // Use broader filter settings for better Logitech compatibility
+                interception_set_filter(_interceptionContext, interception_is_mouse, (ushort)FilterMouseState.All);
+                interception_set_filter(_interceptionContext, interception_is_keyboard, (ushort)FilterKeyState.All);
+            }
+            catch (DllNotFoundException ex)
+            {
+                throw new Exception("Failed to load interception.dll. Please install the Interception driver first.", ex);
+            }
+        }
+
+
+        public void SetContextToggle(bool bln)
+        {
+            _isContextBindedToMouse = bln; 
+        }
+
+        public void SetMapperAxis()
+        {
+            // Mouse always controls right stick, WASD always controls left stick
+            currAxisMouseX = Xbox360Axis.RightThumbX;
+            currAxisMouseY = Xbox360Axis.RightThumbY;
+            currAxisMoveX = Xbox360Axis.LeftThumbX;
+            currAxisMoveY = Xbox360Axis.LeftThumbY;
+        }
+
+        public void SwitchSouthPawState()
+        {
+            _southpaw = !_southpaw;
+        }
+
+
+        private bool _keyLeft = false;
+        private bool _keyRight = false;
+        private bool _keyUp = false;
+        private bool _keyDown = false;
+       
+       
+
+        private bool _leftMouseDown = false;
+        private bool _rightMouseDown = false;
+
+        private bool _keyCtrl = false;
+        private bool _keyAlt = false;
+        private bool _keyDelete = false;
+
+        // Added controller button state tracking
+        private bool _keyRSB = false;   // Right Stick Button
+        private bool _keyLSB = false;   // Left Stick Button
+        private bool _keyRB = false;    // Right Bumper
+        private bool _keyRT = false;    // Right Trigger
+        private bool _keyLB = false;    // Left Bumper
+        private bool _keyLT = false;    // Left Trigger
+        private bool _keyY = false;     // Y Button
+        private bool _keyA = false;     // A Button
+        private bool _keyX = false;     // X Button
+        private bool _keyB = false;     // B Button
+        private bool _keyDPadUp = false;
+        private bool _keyDPadDown = false;
+        private bool _keyDPadLeft = false;
+        private bool _keyDPadRight = false;
+        private bool _keyBack = false;  // Back Button
+        private bool _keyStart = false; // Start Button
+
+     
+
+        public void SetFilters()
+        {
+            // For Logitech mice, we need to ensure we're capturing all mouse inputs
+            ushort mouseFilter = _locked ? (ushort)(FilterMouseState.Button5Down | FilterMouseState.MouseWheel) : (ushort)FilterMouseState.All;
+            ushort keyboardFilter = _locked ? (ushort)FilterKeyState.None : keyboardFilterInit;
+            
+            try {
+                interception_set_filter(_interceptionContext, interception_is_mouse, mouseFilter);
+                interception_set_filter(_interceptionContext, interception_is_keyboard, keyboardFilter);
+            }
+            catch (Exception ex) {
+                Debug.WriteLine($"Error setting filters: {ex.Message}");
+            }
+        }
+
+        public void ReleaseFilters()
+        {
+            ushort mouseFilter = (ushort)(FilterMouseState.None);
+            ushort keyboardFilter = (ushort)FilterKeyState.None;
+            interception_set_filter(_interceptionContext, interception_is_mouse, mouseFilter);
+            interception_set_filter(_interceptionContext, interception_is_keyboard, keyboardFilter);
+        }
+
+        private double ExponentialMapping(double value, double exponent, double scale)
+        {
+            // Enhanced to better simulate Warzone console aim assist behavior
+            // This provides a lower acceleration curve for small movements (better precision)
+            // And higher acceleration for faster movements (better turning)
+            double absValue = Math.Abs(value);
+            double thresholdValue = 3.0; // Lower threshold for aim assist to kick in earlier
+            
+            double result;
+            if (_warzoneAimAssistEnabled) {
+                if (absValue < thresholdValue) {
+                    // Slow, precise movements - stronger aim assist zone
+                    // Apply stronger slowdown for more precise aiming
+                    result = scale * _aimAssistSlowdownFactor * absValue;
+                } else if (absValue < thresholdValue * 2) {
+                    // Medium speed movements - apply snap effect for target acquisition
+                    // This creates the "sticky" feeling when passing over targets
+                    result = scale * _aimAssistSnapFactor * absValue;
+                } else {
+                    // Fast, turning movements - apply exponential curve for quick turns
+                    // Warzone needs faster turning for checking surroundings
+                    result = scale * (Math.Pow(absValue - thresholdValue, exponent * 0.9) + (thresholdValue * _aimAssistSlowdownFactor));
+                }
+                
+                // Apply overall aim assist strength multiplier
+                result *= _aimAssistStrength;
+            } else {
+                // Original behavior when aim assist is disabled
+                if (absValue < thresholdValue) {
+                    result = scale * 0.8 * absValue;
+                } else {
+                    result = scale * (Math.Pow(absValue - thresholdValue, exponent) + (thresholdValue * 0.8));
+                }
+            }
+            
+            return Math.Sign(value) * result;
+        }
+
+        private void zxmapperTask()
+        {
+            try
+            {
+                while (interception_receive(_interceptionContext, device = interception_wait(_interceptionContext), ref stroke, 1) > 0)
+                {
+                    if (interception_is_mouse(device) == 1)
+                    {
+                        MouseStroke mouseStroke = (MouseStroke)stroke;
+                        
+                        // Special handling for Logitech mice - they often need pass-through for certain states
+                        bool isLogitech = IsLogitechMouse(device);
+                        if (isLogitech && ShouldPassThroughLogitechEvent(mouseStroke))
+                        {
+                            byte[] strokeBytes = getBytes(mouseStroke);
+                            interception_send(_interceptionContext, device, strokeBytes, 1);
+                            continue;
+                        }
+
+                        // Pass through scroll wheel events
+                        if (mouseStroke.rolling != 0)
+                        {
+                            byte[] strokeBytes = getBytes(mouseStroke);
+                            interception_send(_interceptionContext, device, strokeBytes, 1);
+                            continue;
+                        }
+
+                        if (((mouseStroke.state & (ushort)ScanCodes.TOGGLE) != 0))
+                        {
+                            SwitchLockedState();
+                            SetFilters();
+                        }
+
+                        // Enhanced mouse movement calculation with better precision
+                        double scaledX = mouseStroke.x * (sensX / 1.0); // Base sensitivity
+                        double scaledY = mouseStroke.y * (sensY / 1.0);
+
+                        // Improved exponential mapping with stronger scale factor influence
+                        double scaleInfluence = Math.Pow(scaleFactor / 100.0, 2.0);
+                        double expScaledX = ExponentialMapping(
+                            scaledX,
+                            0.5 + (expFactor / 100.0), // Range from 0.5 to 1.25 for acceleration
+                            scaleInfluence * 1.5 // Increased scale impact
+                        );
+                        double expScaledY = ExponentialMapping(
+                            scaledY,
+                            0.5 + (expFactor / 100.0),
+                            scaleInfluence * 1.5
+                        );
+
+                        // Enhanced smoothing with weighted average - modified for better aim assist
+                        smoothedX[smoothIndex] = expScaledX;
+                        smoothedY[smoothIndex] = expScaledY;
+                        smoothIndex = (smoothIndex + 1) % smoothing;
+
+                        // Calculate weighted moving average with enhanced weights for Warzone
+                        double weightSum = 0;
+                        double weightedSumX = 0;
+                        double weightedSumY = 0;
+                        
+                        for (int i = 0; i < smoothing; i++)
+                        {
+                            int idx = (smoothIndex - 1 - i + smoothing) % smoothing;
+                            
+                            // Enhanced weights that create stronger aim assist effect
+                            // Prioritizes recent inputs heavily for reduced lag while maintaining smoothness
+                            double weight;
+                            if (i == 0) {
+                                weight = 5.0; // Highest weight on most recent input
+                            } else if (i == 1) {
+                                weight = 3.0; // Strong weight on second most recent
+                            } else {
+                                weight = 1.0 + (smoothing - i) * 0.6; // Gradual falloff
+                            }
+                            
+                            weightSum += weight;
+                            weightedSumX += smoothedX[idx] * weight;
+                            weightedSumY += smoothedY[idx] * weight;
+                        }
+
+                        double averageX = weightedSumX / weightSum;
+                        double averageY = weightedSumY / weightSum;
+
+                        // Aimbot-like behavior with headshot targeting
+                        double movementMagnitude = Math.Sqrt(averageX * averageX + averageY * averageY);
+                        
+                        // Modified acceleration curve for aimbot-like snap
+                        double dynamicCapFactor = Math.Min(capFactor, 
+                            capFactor * (1.0 + (movementMagnitude / 400.0) * scaleInfluence));
+                            
+                        if (_warzoneAimAssistEnabled) {
+                            // Extreme stickiness zones for aimbot-like behavior
+                            if (movementMagnitude < 30) {
+                                // Micro-movements - extreme aim assist for aimbot-like precision
+                                // This creates an almost perfect lock-on effect
+                                averageX *= 0.3; // Extreme slowdown for perfect horizontal tracking
+                                averageY *= 0.2; // Even more extreme for vertical (headshot targeting)
+                                
+                                // Apply vertical offset for headshot targeting when on target
+                                if (_headshotTargeting) {
+                                    // Add a slight upward bias to target the head area
+                                    // Only apply when movement is very small (likely on target)
+                                    averageY += _verticalOffset * dynamicCapFactor;
+                                }
+                            }
+                            else if (movementMagnitude >= 30 && movementMagnitude < 100) {
+                                // Slow movements - strong aim assist with snap effect
+                                // This creates a strong pull toward the target
+                                averageX *= 0.5; // Strong horizontal slowdown
+                                averageY *= 0.4; // Even stronger vertical slowdown
+                                
+                                // Apply partial vertical offset for headshot targeting
+                                if (_headshotTargeting) {
+                                    averageY += (_verticalOffset * 0.7) * dynamicCapFactor;
+                                }
+                                
+                                // Add snap effect - pull toward the direction of movement
+                                // This simulates the "snap" of an aimbot
+                                averageX *= _aimAssistSnapFactor;
+                                averageY *= _aimAssistSnapFactor;
+                            }
+                            else if (movementMagnitude >= 100 && movementMagnitude < 250) {
+                                // Medium-speed movements - strong amplification for target acquisition
+                                // This helps with snapping to targets quickly
+                                averageX *= 1.5; // Strong amplification for faster target acquisition
+                                averageY *= 1.3; // Slightly less vertical amplification
+                                
+                                // Apply minimal vertical offset
+                                if (_headshotTargeting && movementMagnitude < 150) {
+                                    averageY += (_verticalOffset * 0.3) * dynamicCapFactor;
+                                }
+                            }
+                            else if (movementMagnitude >= 250) {
+                                // Fast movements - less interference for better turning
+                                averageX *= 1.0; // No modification for natural turning
+                                averageY *= 0.95; // Slight reduction for vertical
+                            }
+                        } else {
+                            // Original behavior when aim assist is disabled
+                            if (movementMagnitude > 100 && movementMagnitude < 300) {
+                                averageX *= 1.1;
+                                averageY *= 1.1;
+                            } else if (movementMagnitude >= 300) {
+                                averageX *= 0.95;
+                                averageY *= 0.95;
+                            }
+                        }
+                        // Apply smoothed capping
+                        averageX = Math.Max(Math.Min(averageX, dynamicCapFactor), -dynamicCapFactor);
+                        averageY = Math.Max(Math.Min(averageY, dynamicCapFactor), -dynamicCapFactor);
+
+                        // Convert to controller values with improved precision
+                        short joystickX = (short)(averageX * 32767 / dynamicCapFactor);
+                        short joystickY = (short)(averageY * 32767 / -dynamicCapFactor);
+
+                        // Ensure values stay within valid range
+                        joystickX = (short)Math.Max(Math.Min((int)joystickX, 32767), -32767);
+                        joystickY = (short)Math.Max(Math.Min((int)joystickY, 32767), -32767);
+
+                        _lastMouseMoveTime = DateTime.Now;
+
+                        // Handle mouse buttons with improved state tracking
+                        if ((mouseStroke.state & 1) != 0)  // Left mouse button down
+                        {
+                            if (!_leftMouseDown) // Only trigger if not already down
+                            {
+                                _leftMouseDown = true;
+                                HandleMouseAction(_leftMouseBinding, true);
+                            }
+                        }
+                        else if ((mouseStroke.state & 2) != 0)  // Left mouse button up
+                        {
+                            if (_leftMouseDown) // Only trigger if was down
+                            {
+                                _leftMouseDown = false;
+                                HandleMouseAction(_leftMouseBinding, false);
+                            }
+                        }
+
+                        if ((mouseStroke.state & 4) != 0)  // Right mouse button down
+                        {
+                            if (!_rightMouseDown) // Only trigger if not already down
+                            {
+                                _rightMouseDown = true;
+                                HandleMouseAction(_rightMouseBinding, true);
+                            }
+                        }
+                        else if ((mouseStroke.state & 8) != 0)  // Right mouse button up
+                        {
+                            if (_rightMouseDown) // Only trigger if was down
+                            {
+                                _rightMouseDown = false;
+                                HandleMouseAction(_rightMouseBinding, false);
+                            }
+                        }
+
+                        if ((mouseStroke.state & 16) != 0)  // Middle mouse button down
+                        {
+                            HandleMouseAction(_middleMouseBinding, true);
+                        }
+                        else if ((mouseStroke.state & 32) != 0)  // Middle mouse button up
+                        {
+                            HandleMouseAction(_middleMouseBinding, false);
+                        }
+
+                        _controller.SetAxisValue(currAxisMouseX, joystickX);
+                        _controller.SetAxisValue(currAxisMouseY, joystickY);
+
+                        UpdateMouseState();
+                    }
+                    else if (interception_is_keyboard(device) == 1)
+                    {
+                        if (firstTimeSetup)
+                        {
+                            _keyboardDevice = device;
+                            firstTimeSetup = false;
+                        }
+
+                        KeyStroke keyStroke = (KeyStroke)stroke;
+                        _currKeystroke = keyStroke;
+                        int code = keyStroke.code;
+                        bool isKeyDown = keyStroke.state == 0;
+
+                        // First check if we need to pass the keystroke through to the system
+                        bool handled = false;
+
+                        // Handle only the keys defined in ScanCodes
+                        if (code == ScanCodes.FORWARD)
+                        {
+                            _keyUp = isKeyDown;
+                            if (isKeyDown) _lastDirectionY = DirectionStateY.Up;
+                            else if (_lastDirectionY == DirectionStateY.Up && !_keyDown) _lastDirectionY = DirectionStateY.None;
+                            else if (_lastDirectionY == DirectionStateY.Up && _keyDown) _lastDirectionY = DirectionStateY.Down;
+                            handled = true;
+                        }
+                        else if (code == ScanCodes.BACKWARDS)
+                        {
+                            _keyDown = isKeyDown;
+                            if (isKeyDown) _lastDirectionY = DirectionStateY.Down;
+                            else if (_lastDirectionY == DirectionStateY.Down && !_keyUp) _lastDirectionY = DirectionStateY.None;
+                            else if (_lastDirectionY == DirectionStateY.Down && _keyUp) _lastDirectionY = DirectionStateY.Up;
+                            handled = true;
+                        }
+                        else if (code == ScanCodes.LEFT)
+                        {
+                            _keyLeft = isKeyDown;
+                            if (isKeyDown) _lastDirectionX = DirectionStateX.Left;
+                            else if (_lastDirectionX == DirectionStateX.Left && !_keyRight) _lastDirectionX = DirectionStateX.None;
+                            else if (_lastDirectionX == DirectionStateX.Left && _keyRight) _lastDirectionX = DirectionStateX.Right;
+                            handled = true;
+                        }
+                        else if (code == ScanCodes.RIGHT)
+                        {
+                            _keyRight = isKeyDown;
+                            if (isKeyDown) _lastDirectionX = DirectionStateX.Right;
+                            else if (_lastDirectionX == DirectionStateX.Right && !_keyLeft) _lastDirectionX = DirectionStateX.None;
+                            else if (_lastDirectionX == DirectionStateX.Right && _keyLeft) _lastDirectionX = DirectionStateX.Left;
+                            handled = true;
+                        }
+                        else if (code == ScanCodes.ABUTTON) { _keyA = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.BBUTTON) { _keyB = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.XBUTTON) { _keyX = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.YBUTTON) { _keyY = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.LB) { _keyLB = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.RB) { _keyRB = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.LT) { _keyLT = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.RT) { _keyRT = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.LSB) { _keyLSB = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.RSB) { _keyRSB = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.DPAD_UP) { _keyDPadUp = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.DPAD_DOWN) { _keyDPadDown = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.DPAD_LEFT) { _keyDPadLeft = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.DPAD_RIGHT) { _keyDPadRight = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.BACK) { _keyBack = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.START) { _keyStart = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.CTRL) { _keyCtrl = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.ALT) { _keyAlt = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.DELETE) { _keyDelete = isKeyDown; handled = true; }
+                        else if (code == ScanCodes.TOGGLE) { 
+                            if (isKeyDown) {
+                                SwitchLockedState();
+                                SetFilters();
+                            }
+                            handled = true; 
+                        }
+
+                        // If not handled, pass through to the system
+                        if (!handled) 
+                        {
+                            byte[] strokeBytes = getBytes(keyStroke);
+                            interception_send(_interceptionContext, device, strokeBytes, 1);
+                        }
+
+                        // Special check for CTRL+ALT+DELETE
+                        if (_keyCtrl && _keyAlt && _keyDelete) {
+                            SwitchLockedState();
+                            SetFilters();
+                        }
+
+                        // Update controller state with all current key states
+                        UpdateControllerState();
+                        CheckForAxisResetX();
+                        CheckForAxisResetY();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine($"Error in zxmapperTask: {ex.Message}");
+                ReleaseFilters();
+            }
+        }
+
+        public void LoadConfiguration(string path)
+        {
+            try
+            {
+                if (File.Exists(path))
+                {
+                    // Load mouse button bindings
+                    _leftMouseBinding = configData.LeftMouseBinding;
+                    _rightMouseBinding = configData.RightMouseBinding;
+                    _middleMouseBinding = configData.MiddleMouseBinding;
+
+                    // Load other settings
+                    if (configData.BooleanSettings.TryGetValue("_southpaw", out bool southpaw))
+                    {
+                        _southpaw = southpaw;
+                    }
+
+                    if (configData.BooleanSettings.TryGetValue("_streamProof", out bool streamProof))
+                    {
+                        _isStreamProof = streamProof;
+                    }
+
+                    // Load sensitivity settings
+                    if (configData.SensitiviySettings.TryGetValue("sensX", out double sensXValue))
+                    {
+                        sensX = sensXValue;
+                    }
+
+                    if (configData.SensitiviySettings.TryGetValue("sensY", out double sensYValue))
+                    {
+                        sensY = sensYValue;
+                    }
+
+                    if (configData.SensitiviySettings.TryGetValue("scaleFactor", out double scaleFactorValue))
+                    {
+                        scaleFactor = scaleFactorValue;
+                    }
+
+                    if (configData.SensitiviySettings.TryGetValue("expFactor", out double expFactorValue))
+                    {
+                        expFactor = expFactorValue;
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                System.Windows.MessageBox.Show($"Error loading configuration: {ex.Message}", "Error", 
+                    System.Windows.MessageBoxButton.OK, System.Windows.MessageBoxImage.Error);
+            }
+        }
+
+        public void SetToggleMode(bool isToggleMode)
+        {
+            _isContextBindedToMouse = isToggleMode;
+        }
+
+        public void SetLeftMouseBinding(Action action)
+        {
+            _leftMouseBinding = action;
+        }
+
+        public void SetRightMouseBinding(Action action)
+        {
+            _rightMouseBinding = action;
+        }
+
+        public void SetMiddleMouseBinding(Action action)
+        {
+            _middleMouseBinding = action;
+        }
+
+        public void UpdateMapping(Action action, int scanCode)
+        {
+            switch (action)
+            {
+                case Action.A:
+                    ScanCodes.ABUTTON = scanCode;
+                    break;
+                case Action.B:
+                    ScanCodes.BBUTTON = scanCode;
+                    break;
+                case Action.X:
+                    ScanCodes.XBUTTON = scanCode;
+                    break;
+                case Action.Y:
+                    ScanCodes.YBUTTON = scanCode;
+                    break;
+                case Action.LB:
+                    ScanCodes.LB = scanCode;
+                    break;
+                case Action.RB:
+                    ScanCodes.RB = scanCode;
+                    break;
+                case Action.LSB:
+                    ScanCodes.LSB = scanCode;
+                    break;
+                case Action.RSB:
+                    ScanCodes.RSB = scanCode;
+                    break;
+                case Action.DPadUp:
+                    ScanCodes.DPAD_UP = scanCode;
+                    break;
+                case Action.DPadDown:
+                    ScanCodes.DPAD_DOWN = scanCode;
+                    break;
+                case Action.DPadLeft:
+                    ScanCodes.DPAD_LEFT = scanCode;
+                    break;
+                case Action.DPadRight:
+                    ScanCodes.DPAD_RIGHT = scanCode;
+                    break;
+                case Action.Back:
+                    ScanCodes.BACK = scanCode;
+                    break;
+                case Action.Start:
+                    ScanCodes.START = scanCode;
+                    break;
+                case Action.LT:
+                    ScanCodes.LT = scanCode;
+                    break;
+                case Action.RT:
+                    ScanCodes.RT = scanCode;
+                    break;
+            }
+        }
+
+        private void HandleMouseAction(Action action, bool isPressed)
+        {
+            switch (action)
+            {
+                case Action.A:
+                    _controller.SetButtonState(Xbox360Button.A, isPressed);
+                    break;
+                case Action.B:
+                    _controller.SetButtonState(Xbox360Button.B, isPressed);
+                    break;
+                case Action.X:
+                    _controller.SetButtonState(Xbox360Button.X, isPressed);
+                    break;
+                case Action.Y:
+                    _controller.SetButtonState(Xbox360Button.Y, isPressed);
+                    break;
+                case Action.LB:
+                    _controller.SetButtonState(Xbox360Button.LeftShoulder, isPressed);
+                    break;
+                case Action.RB:
+                    _controller.SetButtonState(Xbox360Button.RightShoulder, isPressed);
+                    break;
+                case Action.LT:
+                    _controller.SetSliderValue(Xbox360Slider.LeftTrigger, isPressed ? byte.MaxValue : byte.MinValue);
+                    break;
+                case Action.RT:
+                    _controller.SetSliderValue(Xbox360Slider.RightTrigger, isPressed ? byte.MaxValue : byte.MinValue);
+                    break;
+                case Action.DPadUp:
+                case Action.MouseMiddle:
+                    _controller.SetButtonState(Xbox360Button.Up, isPressed);
+                    break;
+                case Action.DPadDown:
+                    _controller.SetButtonState(Xbox360Button.Down, isPressed);
+                    break;
+                case Action.DPadLeft:
+                    _controller.SetButtonState(Xbox360Button.Left, isPressed);
+                    break;
+                case Action.DPadRight:
+                    _controller.SetButtonState(Xbox360Button.Right, isPressed);
+                    break;
+            }
+        }
+public static class MathHelper
+{
+    public static double Clamp(double value, double min, double max)
+    {
+        return (value < min) ? min : (value > max) ? max : value;
+    }
+
+    public static int Clamp(int value, int min, int max)
+    {
+        return (value < min) ? min : (value > max) ? max : value;
+    }
+}
+        // Helper methods for Logitech mouse detection and handling
+        private bool IsLogitechMouse(int deviceId)
+        {
+            // This is a simple check based on common Logitech device IDs
+            // A more comprehensive check would query the device properties
+            return (deviceId >= 10 && deviceId <= 20); // Common range for Logitech devices
+        }
+        
+        private bool ShouldPassThroughLogitechEvent(MouseStroke stroke)
+        {
+            // Logitech mice often need special handling for certain events
+            // For example, their additional buttons or specific movement patterns
+            
+            // Pass through special buttons (e.g., forward/back, DPI buttons)
+            if ((stroke.state & 0xFF00) != 0)
+            {
+                return true;
+            }
+            
+            // Pass through specific movement patterns that might be gestures
+            if (stroke.x > 100 || stroke.y > 100)
+            {
+                return true;
+            }
+            
+            return false;
+        }
+    }
+}

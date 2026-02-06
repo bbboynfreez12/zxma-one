@@ -1,0 +1,1248 @@
+2025-04-11 16:19:53.430: Application starting...
+2025-04-11 16:19:53.434: Event handlers registered
+2025-04-11 16:19:53.438: OnStartup called
+2025-04-11 16:19:53.441: MainWindow constructor starting
+2025-04-11 16:19:53.441: Calling InitializeComponent
+2025-04-11 16:19:53.538: InitializeComponent completed
+2025-04-11 16:19:53.538: Setting up KeyDown handler
+2025-04-11 16:19:53.539: Setting up key mappings
+2025-04-11 16:19:53.543: MainWindow constructor completed successfully
+2025-04-11 16:19:53.631: Window_Loaded starting
+2025-04-11 16:19:53.631: Checking for interception.dll
+2025-04-11 16:19:53.631: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 16:19:53.632: interception.dll found
+2025-04-11 16:19:53.632: Creating UI elements
+2025-04-11 16:19:53.636: UI elements created
+2025-04-11 16:19:53.636: Initializing drivers
+2025-04-11 16:19:53.645: InitializeDrivers starting
+2025-04-11 16:19:53.652: Driver initialization successful
+2025-04-11 16:19:53.652: Drivers initialized successfully
+2025-04-11 16:19:53.677: Mapper created
+2025-04-11 16:19:53.677: Loading configuration
+2025-04-11 16:19:53.678: Configuration loaded
+2025-04-11 16:19:53.683: Window_Loaded completed successfully
+2025-04-11 16:19:53.692: MainWindow created and shown
+2025-04-11 17:30:47.171: Application starting...
+2025-04-11 17:30:47.173: Event handlers registered
+2025-04-11 17:30:47.181: OnStartup called
+2025-04-11 17:30:47.186: MainWindow constructor starting
+2025-04-11 17:30:47.187: Calling InitializeComponent
+2025-04-11 17:30:47.303: InitializeComponent completed
+2025-04-11 17:30:47.304: Setting up KeyDown handler
+2025-04-11 17:30:47.304: Setting up key mappings
+2025-04-11 17:30:47.308: MainWindow constructor completed successfully
+2025-04-11 17:30:47.410: Window_Loaded starting
+2025-04-11 17:30:47.411: Checking for interception.dll
+2025-04-11 17:30:47.411: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 17:30:47.411: interception.dll found
+2025-04-11 17:30:47.412: Creating UI elements
+2025-04-11 17:30:47.417: UI elements created
+2025-04-11 17:30:47.417: Initializing drivers
+2025-04-11 17:30:47.430: InitializeDrivers starting
+2025-04-11 17:30:47.437: Driver initialization successful
+2025-04-11 17:30:47.438: Drivers initialized successfully
+2025-04-11 17:30:47.525: Mapper created
+2025-04-11 17:30:47.525: Loading configuration
+2025-04-11 17:30:47.527: Configuration loaded
+2025-04-11 17:30:47.531: Window_Loaded completed successfully
+2025-04-11 17:30:47.539: MainWindow created and shown
+2025-04-11 19:35:09.482: Application starting...
+2025-04-11 19:35:09.484: Event handlers registered
+2025-04-11 19:35:09.489: OnStartup called
+2025-04-11 19:35:09.491: MainWindow constructor starting
+2025-04-11 19:35:09.492: Calling InitializeComponent
+2025-04-11 19:35:09.593: InitializeComponent completed
+2025-04-11 19:35:09.593: Setting up KeyDown handler
+2025-04-11 19:35:09.594: Setting up key mappings
+2025-04-11 19:35:09.598: MainWindow constructor completed successfully
+2025-04-11 19:35:09.688: Window_Loaded starting
+2025-04-11 19:35:09.689: Checking for interception.dll
+2025-04-11 19:35:09.689: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 19:35:09.689: interception.dll found
+2025-04-11 19:35:09.690: Creating UI elements
+2025-04-11 19:35:09.694: UI elements created
+2025-04-11 19:35:09.694: Initializing drivers
+2025-04-11 19:35:09.706: InitializeDrivers starting
+2025-04-11 19:35:09.713: Driver initialization successful
+2025-04-11 19:35:09.713: Drivers initialized successfully
+2025-04-11 19:35:09.736: Mapper created
+2025-04-11 19:35:09.736: Loading configuration
+2025-04-11 19:35:09.739: Configuration loaded
+2025-04-11 19:35:09.744: Window_Loaded completed successfully
+2025-04-11 19:35:09.753: MainWindow created and shown
+2025-04-11 19:52:06.735: Application starting...
+2025-04-11 19:52:06.738: Event handlers registered
+2025-04-11 19:52:06.742: OnStartup called
+2025-04-11 19:52:06.745: MainWindow constructor starting
+2025-04-11 19:52:06.745: Calling InitializeComponent
+2025-04-11 19:52:06.859: InitializeComponent completed
+2025-04-11 19:52:06.859: Setting up KeyDown handler
+2025-04-11 19:52:06.859: Setting up key mappings
+2025-04-11 19:52:06.865: MainWindow constructor completed successfully
+2025-04-11 19:52:06.953: Window_Loaded starting
+2025-04-11 19:52:06.954: Checking for interception.dll
+2025-04-11 19:52:06.954: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 19:52:06.954: interception.dll found
+2025-04-11 19:52:06.954: Creating UI elements
+2025-04-11 19:52:06.956: UI elements created
+2025-04-11 19:52:06.956: Initializing drivers
+2025-04-11 19:52:06.987: InitializeDrivers starting
+2025-04-11 19:52:07.001: Driver initialization successful
+2025-04-11 19:52:07.001: Drivers initialized successfully
+2025-04-11 19:52:07.049: Mapper created
+2025-04-11 19:52:07.049: Loading configuration
+2025-04-11 19:52:07.056: Configuration loaded
+2025-04-11 19:52:07.057: Initializing Xbox controller UI
+2025-04-11 19:52:07.058: Xbox controller UI initialized
+2025-04-11 19:52:07.064: Window_Loaded completed successfully
+2025-04-11 19:52:07.073: MainWindow created and shown
+2025-04-11 19:57:22.536: Application starting...
+2025-04-11 19:57:22.539: Event handlers registered
+2025-04-11 19:57:22.543: OnStartup called
+2025-04-11 19:57:22.545: MainWindow constructor starting
+2025-04-11 19:57:22.546: Calling InitializeComponent
+2025-04-11 19:57:22.648: InitializeComponent completed
+2025-04-11 19:57:22.648: Setting up KeyDown handler
+2025-04-11 19:57:22.649: Setting up key mappings
+2025-04-11 19:57:22.653: MainWindow constructor completed successfully
+2025-04-11 19:57:22.754: Window_Loaded starting
+2025-04-11 19:57:22.754: Checking for interception.dll
+2025-04-11 19:57:22.755: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 19:57:22.756: interception.dll found
+2025-04-11 19:57:22.756: Creating UI elements
+2025-04-11 19:57:22.760: UI elements created
+2025-04-11 19:57:22.760: Initializing drivers
+2025-04-11 19:57:22.770: InitializeDrivers starting
+2025-04-11 19:57:22.777: Driver initialization successful
+2025-04-11 19:57:22.777: Drivers initialized successfully
+2025-04-11 19:57:22.799: Mapper created
+2025-04-11 19:57:22.799: Loading configuration
+2025-04-11 19:57:22.806: Configuration loaded
+2025-04-11 19:57:22.806: Initializing Xbox controller UI
+2025-04-11 19:57:22.807: Xbox controller UI initialized
+2025-04-11 19:57:22.812: Window_Loaded completed successfully
+2025-04-11 19:57:22.826: MainWindow created and shown
+2025-04-11 19:59:43.290: Application starting...
+2025-04-11 19:59:43.293: Event handlers registered
+2025-04-11 19:59:43.297: OnStartup called
+2025-04-11 19:59:43.299: MainWindow constructor starting
+2025-04-11 19:59:43.299: Calling InitializeComponent
+2025-04-11 19:59:43.399: InitializeComponent completed
+2025-04-11 19:59:43.399: Setting up KeyDown handler
+2025-04-11 19:59:43.399: Setting up key mappings
+2025-04-11 19:59:43.403: MainWindow constructor completed successfully
+2025-04-11 19:59:43.505: Window_Loaded starting
+2025-04-11 19:59:43.505: Checking for interception.dll
+2025-04-11 19:59:43.506: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 19:59:43.506: interception.dll found
+2025-04-11 19:59:43.506: Creating UI elements
+2025-04-11 19:59:43.511: UI elements created
+2025-04-11 19:59:43.512: Initializing drivers
+2025-04-11 19:59:43.521: InitializeDrivers starting
+2025-04-11 19:59:43.529: Driver initialization successful
+2025-04-11 19:59:43.529: Drivers initialized successfully
+2025-04-11 19:59:43.551: Mapper created
+2025-04-11 19:59:43.551: Loading configuration
+2025-04-11 19:59:43.557: Configuration loaded
+2025-04-11 19:59:43.558: Initializing Xbox controller UI
+2025-04-11 19:59:43.559: Xbox controller UI initialized
+2025-04-11 19:59:43.565: Window_Loaded completed successfully
+2025-04-11 19:59:43.580: MainWindow created and shown
+2025-04-11 20:00:01.203: Button clicked with string tag: A, converted to action: A
+2025-04-11 20:00:02.904: Key pressed: D3, converting to scan code
+2025-04-11 20:00:02.905: Converted to scan code: 4
+2025-04-11 20:00:02.905: Updated mapping for A to 4
+2025-04-11 20:00:04.506: Button clicked with direct Action tag: A
+2025-04-11 20:00:05.086: Key pressed: D3, converting to scan code
+2025-04-11 20:00:05.087: Converted to scan code: 4
+2025-04-11 20:00:05.088: Updated mapping for A to 4
+2025-04-11 20:03:55.108: Application starting...
+2025-04-11 20:03:55.112: Event handlers registered
+2025-04-11 20:03:55.116: OnStartup called
+2025-04-11 20:03:55.118: MainWindow constructor starting
+2025-04-11 20:03:55.118: Calling InitializeComponent
+2025-04-11 20:03:55.219: InitializeComponent completed
+2025-04-11 20:03:55.219: Setting up KeyDown handler
+2025-04-11 20:03:55.220: Setting up key mappings
+2025-04-11 20:03:55.224: MainWindow constructor completed successfully
+2025-04-11 20:03:55.332: Window_Loaded starting
+2025-04-11 20:03:55.368: Checking for interception.dll
+2025-04-11 20:03:55.368: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 20:03:55.369: interception.dll found
+2025-04-11 20:03:55.369: Creating UI elements
+2025-04-11 20:03:55.373: UI elements created
+2025-04-11 20:03:55.374: Debugging Xbox buttons...
+2025-04-11 20:03:55.375: btnA is null: False
+2025-04-11 20:03:55.375: btnB is null: False
+2025-04-11 20:03:55.375: btnX is null: False
+2025-04-11 20:03:55.375: btnY is null: False
+2025-04-11 20:03:55.376: btnLB is null: False
+2025-04-11 20:03:55.376: btnRB is null: False
+2025-04-11 20:03:55.376: btnLT is null: False
+2025-04-11 20:03:55.376: btnRT is null: False
+2025-04-11 20:03:55.377: btnLSB is null: False
+2025-04-11 20:03:55.377: btnRSB is null: False
+2025-04-11 20:03:55.377: btnA tag: A
+2025-04-11 20:03:55.377: btnB tag: B
+2025-04-11 20:03:55.378: btnX tag: X
+2025-04-11 20:03:55.378: btnY tag: Y
+2025-04-11 20:03:55.378: Adding click handler to btnA
+2025-04-11 20:03:55.378: Adding click handler to btnB
+2025-04-11 20:03:55.379: Xbox button debugging complete
+2025-04-11 20:03:55.379: Initializing drivers
+2025-04-11 20:03:55.387: InitializeDrivers starting
+2025-04-11 20:03:55.526: Driver initialization successful
+2025-04-11 20:03:55.527: Drivers initialized successfully
+2025-04-11 20:03:55.547: Mapper created
+2025-04-11 20:03:55.548: Loading configuration
+2025-04-11 20:03:55.556: Configuration loaded
+2025-04-11 20:03:55.557: Initializing Xbox controller UI
+2025-04-11 20:03:55.557: Finding Xbox buttons in the visual tree
+2025-04-11 20:03:55.558: Attaching click handlers to Xbox buttons
+2025-04-11 20:03:55.559: Click handler attached to btnA
+2025-04-11 20:03:55.559: Click handler attached to btnB
+2025-04-11 20:03:55.559: Click handler attached to btnX
+2025-04-11 20:03:55.560: Click handler attached to btnY
+2025-04-11 20:03:55.560: Click handlers attached to all available Xbox buttons
+2025-04-11 20:03:55.560: After search - btnA is null: False
+2025-04-11 20:03:55.560: After search - btnB is null: False
+2025-04-11 20:03:55.560: After search - btnX is null: False
+2025-04-11 20:03:55.561: After search - btnY is null: False
+2025-04-11 20:03:55.562: Xbox controller UI initialized
+2025-04-11 20:03:55.565: Window_Loaded completed successfully
+2025-04-11 20:03:55.576: MainWindow created and shown
+2025-04-11 20:04:19.185: ControllerButton_Click called
+2025-04-11 20:04:19.186: Sender type: Button
+2025-04-11 20:04:19.186: Button clicked: , Tag: A
+2025-04-11 20:04:19.187: Button clicked with direct Action tag: A
+2025-04-11 20:04:19.187: Setting up for key mapping to action: A
+2025-04-11 20:04:24.329: Key pressed: D7, converting to scan code
+2025-04-11 20:04:24.329: Converted to scan code: 8
+2025-04-11 20:04:24.330: Updated mapping for A to 8
+2025-04-11 20:04:25.342: ControllerButton_Click called
+2025-04-11 20:04:25.342: Sender type: Button
+2025-04-11 20:04:25.342: Button clicked: , Tag: B
+2025-04-11 20:04:25.343: Button clicked with direct Action tag: B
+2025-04-11 20:04:25.343: Setting up for key mapping to action: B
+2025-04-11 20:04:25.952: Key pressed: D7, converting to scan code
+2025-04-11 20:04:25.953: Converted to scan code: 8
+2025-04-11 20:04:25.953: Updated mapping for B to 8
+2025-04-11 20:04:26.546: ControllerButton_Click called
+2025-04-11 20:04:26.546: Sender type: Button
+2025-04-11 20:04:26.546: Button clicked: , Tag: X
+2025-04-11 20:04:26.547: Button clicked with direct Action tag: X
+2025-04-11 20:04:26.547: Setting up for key mapping to action: X
+2025-04-11 20:04:27.616: Key pressed: D8, converting to scan code
+2025-04-11 20:04:27.617: Converted to scan code: 9
+2025-04-11 20:04:27.617: Updated mapping for X to 9
+2025-04-11 20:04:28.191: ControllerButton_Click called
+2025-04-11 20:04:28.192: Sender type: Button
+2025-04-11 20:04:28.192: Button clicked: , Tag: Y
+2025-04-11 20:04:28.192: Button clicked with direct Action tag: Y
+2025-04-11 20:04:28.192: Setting up for key mapping to action: Y
+2025-04-11 20:04:28.736: Key pressed: D9, converting to scan code
+2025-04-11 20:04:28.737: Converted to scan code: 10
+2025-04-11 20:04:28.737: Updated mapping for Y to 10
+2025-04-11 20:04:31.783: btnA clicked manually
+2025-04-11 20:04:31.783: ControllerButton_Click called
+2025-04-11 20:04:31.783: Sender type: Button
+2025-04-11 20:04:31.784: Button clicked: btnA, Tag: A
+2025-04-11 20:04:31.784: Button clicked with string tag: A
+2025-04-11 20:04:31.784: Converted string tag to action: A
+2025-04-11 20:04:31.785: Setting up for key mapping to action: A
+2025-04-11 20:04:31.785: ControllerButton_Click called
+2025-04-11 20:04:31.785: Sender type: Button
+2025-04-11 20:04:31.786: Already waiting for key press, ignoring click
+2025-04-11 20:04:33.393: Key pressed: D9, converting to scan code
+2025-04-11 20:04:33.394: Converted to scan code: 10
+2025-04-11 20:04:33.394: Updated mapping for A to 10
+2025-04-11 20:25:07.024: Application starting...
+2025-04-11 20:25:07.027: Event handlers registered
+2025-04-11 20:25:07.032: OnStartup called
+2025-04-11 20:25:07.035: MainWindow constructor starting
+2025-04-11 20:25:07.035: Calling InitializeComponent
+2025-04-11 20:25:07.132: InitializeComponent completed
+2025-04-11 20:25:07.133: Setting up KeyDown handler
+2025-04-11 20:25:07.133: Setting up key mappings
+2025-04-11 20:25:07.136: MainWindow constructor completed successfully
+2025-04-11 20:25:07.227: Window_Loaded starting
+2025-04-11 20:25:07.227: Checking for interception.dll
+2025-04-11 20:25:07.228: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 20:25:07.229: interception.dll found
+2025-04-11 20:25:07.230: Button validation: A:True, B:True, X:True, Y:True
+2025-04-11 20:25:07.230: Button validation: LB:True, RB:True, LT:True, RT:True
+2025-04-11 20:25:07.230: Button validation: LSB:True, RSB:True
+2025-04-11 20:25:07.231: Button validation: DPad Up:True, Down:True, Left:True, Right:True
+2025-04-11 20:25:07.231: Checkbox validation: Southpaw:True
+2025-04-11 20:25:07.231: Creating UI elements
+2025-04-11 20:25:07.232: UI elements created
+2025-04-11 20:25:07.239: Initializing drivers
+2025-04-11 20:25:07.249: InitializeDrivers starting
+2025-04-11 20:25:07.255: Driver initialization successful
+2025-04-11 20:25:07.256: Drivers initialized successfully
+2025-04-11 20:25:07.280: Mapper created
+2025-04-11 20:25:07.280: Loading configuration
+2025-04-11 20:25:07.284: Configuration loaded
+2025-04-11 20:25:07.290: Window_Loaded completed successfully
+2025-04-11 20:25:07.298: MainWindow created and shown
+2025-04-11 20:43:15.734: Application starting...
+2025-04-11 20:43:15.737: Event handlers registered
+2025-04-11 20:43:15.742: OnStartup called
+2025-04-11 20:43:15.746: MainWindow constructor starting
+2025-04-11 20:43:15.746: Calling InitializeComponent
+2025-04-11 20:43:15.847: InitializeComponent completed
+2025-04-11 20:43:15.847: Setting up KeyDown handler
+2025-04-11 20:43:15.847: Setting up key mappings
+2025-04-11 20:43:15.849: Initializing key mappings
+2025-04-11 20:43:15.853: Key mappings initialized
+2025-04-11 20:43:15.853: MainWindow constructor completed successfully
+2025-04-11 20:43:15.938: Window_Loaded starting
+2025-04-11 20:43:15.939: Checking for interception.dll
+2025-04-11 20:43:15.939: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 20:43:15.939: interception.dll found
+2025-04-11 20:43:15.939: Creating UI elements
+2025-04-11 20:43:15.942: UI elements created
+2025-04-11 20:43:15.943: Initializing drivers
+2025-04-11 20:43:15.952: InitializeDrivers starting
+2025-04-11 20:43:15.960: Driver initialization successful
+2025-04-11 20:43:15.960: Drivers initialized successfully
+2025-04-11 20:43:15.991: Mapper created
+2025-04-11 20:43:15.991: Loading configuration
+2025-04-11 20:43:15.992: Updating UI from config
+2025-04-11 20:43:15.994: Refreshing button mappings UI
+2025-04-11 20:43:15.996: Button mappings UI refreshed
+2025-04-11 20:43:15.996: UI update from config completed
+2025-04-11 20:43:15.996: Configuration loaded
+2025-04-11 20:43:16.000: Window_Loaded completed successfully
+2025-04-11 20:43:16.015: MainWindow created and shown
+2025-04-11 20:43:27.182: Received key press: Space for button A_Button
+2025-04-11 20:43:27.183: Converted to scan code: 18
+2025-04-11 20:43:27.183: Updating button text for A_Button with scan code 18
+2025-04-11 20:43:27.184: Updated button text to: A Button → Space
+2025-04-11 20:43:27.184: Applying mapping to Mapper: A_Button -> 18
+2025-04-11 20:43:29.253: Received key press: C for button B_Button
+2025-04-11 20:43:29.255: Converted to scan code: 46
+2025-04-11 20:43:29.255: Updating button text for B_Button with scan code 46
+2025-04-11 20:43:29.255: Updated button text to: B Button → C
+2025-04-11 20:43:29.256: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:43:32.322: Saving configuration
+2025-04-11 20:43:32.322: Applying all mappings to ScanCodes
+2025-04-11 20:43:32.326: Configuration saved successfully
+2025-04-11 20:43:45.310: Received key press: F for button X_Button
+2025-04-11 20:43:45.311: Converted to scan code: 49
+2025-04-11 20:43:45.311: Updating button text for X_Button with scan code 49
+2025-04-11 20:43:45.312: Updated button text to: X Button → F
+2025-04-11 20:43:45.312: Applying mapping to Mapper: X_Button -> 49
+2025-04-11 20:43:51.567: Received key press: C for button B_Button
+2025-04-11 20:43:51.567: Converted to scan code: 46
+2025-04-11 20:43:51.567: Updating button text for B_Button with scan code 46
+2025-04-11 20:43:51.568: Updated button text to: B Button → BBUTTON
+2025-04-11 20:43:51.568: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:43:53.031: Received key press: C for button B_Button
+2025-04-11 20:43:53.032: Converted to scan code: 46
+2025-04-11 20:43:53.032: Updating button text for B_Button with scan code 46
+2025-04-11 20:43:53.032: Updated button text to: B Button → BBUTTON
+2025-04-11 20:43:53.032: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:43:54.493: Received key press: C for button B_Button
+2025-04-11 20:43:54.493: Converted to scan code: 46
+2025-04-11 20:43:54.493: Updating button text for B_Button with scan code 46
+2025-04-11 20:43:54.493: Updated button text to: B Button → BBUTTON
+2025-04-11 20:43:54.494: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:43:55.991: Received key press: C for button B_Button
+2025-04-11 20:43:55.991: Converted to scan code: 46
+2025-04-11 20:43:55.992: Updating button text for B_Button with scan code 46
+2025-04-11 20:43:55.992: Updated button text to: B Button → BBUTTON
+2025-04-11 20:43:55.992: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:43:59.415: Received key press: C for button B_Button
+2025-04-11 20:43:59.415: Converted to scan code: 46
+2025-04-11 20:43:59.415: Updating button text for B_Button with scan code 46
+2025-04-11 20:43:59.416: Updated button text to: B Button → BBUTTON
+2025-04-11 20:43:59.416: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:44:02.806: Received key press: E for button Y_Button
+2025-04-11 20:44:02.808: Converted to scan code: 48
+2025-04-11 20:44:02.808: Updating button text for Y_Button with scan code 48
+2025-04-11 20:44:02.808: Updated button text to: Y Button → E
+2025-04-11 20:44:02.808: Applying mapping to Mapper: Y_Button -> 48
+2025-04-11 20:44:04.680: Received key press: C for button B_Button
+2025-04-11 20:44:04.680: Converted to scan code: 46
+2025-04-11 20:44:04.680: Updating button text for B_Button with scan code 46
+2025-04-11 20:44:04.681: Updated button text to: B Button → BBUTTON
+2025-04-11 20:44:04.681: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:44:08.709: Received key press: C for button B_Button
+2025-04-11 20:44:08.709: Converted to scan code: 46
+2025-04-11 20:44:08.709: Updating button text for B_Button with scan code 46
+2025-04-11 20:44:08.709: Updated button text to: B Button → BBUTTON
+2025-04-11 20:44:08.710: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:44:09.305: Received key press: C for button B_Button
+2025-04-11 20:44:09.305: Converted to scan code: 46
+2025-04-11 20:44:09.306: Updating button text for B_Button with scan code 46
+2025-04-11 20:44:09.306: Updated button text to: B Button → BBUTTON
+2025-04-11 20:44:09.306: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:44:09.963: Received key press: C for button B_Button
+2025-04-11 20:44:09.964: Converted to scan code: 46
+2025-04-11 20:44:09.964: Updating button text for B_Button with scan code 46
+2025-04-11 20:44:09.965: Updated button text to: B Button → BBUTTON
+2025-04-11 20:44:09.965: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:44:10.436: Received key press: C for button B_Button
+2025-04-11 20:44:10.437: Converted to scan code: 46
+2025-04-11 20:44:10.437: Updating button text for B_Button with scan code 46
+2025-04-11 20:44:10.437: Updated button text to: B Button → BBUTTON
+2025-04-11 20:44:10.438: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:44:11.610: Received key press: C for button B_Button
+2025-04-11 20:44:11.611: Converted to scan code: 46
+2025-04-11 20:44:11.611: Updating button text for B_Button with scan code 46
+2025-04-11 20:44:11.612: Updated button text to: B Button → BBUTTON
+2025-04-11 20:44:11.612: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:44:11.672: Received key press: C for button B_Button
+2025-04-11 20:44:11.673: Converted to scan code: 46
+2025-04-11 20:44:11.673: Updating button text for B_Button with scan code 46
+2025-04-11 20:44:11.673: Updated button text to: B Button → BBUTTON
+2025-04-11 20:44:11.674: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:44:12.784: Saving configuration
+2025-04-11 20:44:12.784: Applying all mappings to ScanCodes
+2025-04-11 20:44:12.785: Configuration saved successfully
+2025-04-11 20:44:31.384: Received key press: E for button A_Button
+2025-04-11 20:44:31.385: Converted to scan code: 48
+2025-04-11 20:44:31.385: Updating button text for A_Button with scan code 48
+2025-04-11 20:44:31.385: Updated button text to: A Button → YBUTTON
+2025-04-11 20:44:31.385: Applying mapping to Mapper: A_Button -> 48
+2025-04-11 20:44:35.969: Received key press: Space for button A_Button
+2025-04-11 20:44:35.970: Converted to scan code: 18
+2025-04-11 20:44:35.970: Updating button text for A_Button with scan code 18
+2025-04-11 20:44:35.970: Updated button text to: A Button → Space
+2025-04-11 20:44:35.970: Applying mapping to Mapper: A_Button -> 18
+2025-04-11 20:44:38.936: Received key press: E for button Y_Button
+2025-04-11 20:44:38.936: Converted to scan code: 48
+2025-04-11 20:44:38.936: Updating button text for Y_Button with scan code 48
+2025-04-11 20:44:38.936: Updated button text to: Y Button → YBUTTON
+2025-04-11 20:44:38.937: Applying mapping to Mapper: Y_Button -> 48
+2025-04-11 20:44:41.689: Received key press: F for button X_Button
+2025-04-11 20:44:41.689: Converted to scan code: 49
+2025-04-11 20:44:41.689: Updating button text for X_Button with scan code 49
+2025-04-11 20:44:41.690: Updated button text to: X Button → XBUTTON
+2025-04-11 20:44:41.690: Applying mapping to Mapper: X_Button -> 49
+2025-04-11 20:44:43.816: Received key press: C for button B_Button
+2025-04-11 20:44:43.817: Converted to scan code: 46
+2025-04-11 20:44:43.817: Updating button text for B_Button with scan code 46
+2025-04-11 20:44:43.818: Updated button text to: B Button → BBUTTON
+2025-04-11 20:44:43.818: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:44:45.926: Received key press: C for button B_Button
+2025-04-11 20:44:45.926: Converted to scan code: 46
+2025-04-11 20:44:45.927: Updating button text for B_Button with scan code 46
+2025-04-11 20:44:45.927: Updated button text to: B Button → BBUTTON
+2025-04-11 20:44:45.928: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:44:47.592: Received key press: C for button B_Button
+2025-04-11 20:44:47.592: Converted to scan code: 46
+2025-04-11 20:44:47.593: Updating button text for B_Button with scan code 46
+2025-04-11 20:44:47.594: Updated button text to: B Button → BBUTTON
+2025-04-11 20:44:47.594: Applying mapping to Mapper: B_Button -> 46
+2025-04-11 20:44:48.793: Saving configuration
+2025-04-11 20:44:48.794: Applying all mappings to ScanCodes
+2025-04-11 20:44:48.794: Configuration saved successfully
+2025-04-11 20:48:57.663: Application starting...
+2025-04-11 20:48:57.666: Event handlers registered
+2025-04-11 20:48:57.670: OnStartup called
+2025-04-11 20:48:57.673: MainWindow constructor starting
+2025-04-11 20:48:57.673: Calling InitializeComponent
+2025-04-11 20:48:57.773: InitializeComponent completed
+2025-04-11 20:48:57.774: Setting up KeyDown handler
+2025-04-11 20:48:57.775: Setting up key mappings
+2025-04-11 20:48:57.777: Initializing key mappings
+2025-04-11 20:48:57.781: Key mappings initialized
+2025-04-11 20:48:57.782: MainWindow constructor completed successfully
+2025-04-11 20:48:57.870: Window_Loaded starting
+2025-04-11 20:48:57.870: Checking for interception.dll
+2025-04-11 20:48:57.870: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 20:48:57.871: interception.dll found
+2025-04-11 20:48:57.871: Creating UI elements
+2025-04-11 20:48:57.873: Getting key name for scan code: 37
+2025-04-11 20:48:57.873: Getting key name for scan code: 24
+2025-04-11 20:48:57.874: Getting key name for scan code: 38
+2025-04-11 20:48:57.874: Getting key name for scan code: 23
+2025-04-11 20:48:57.874: Getting key name for scan code: 35
+2025-04-11 20:48:57.874: Getting key name for scan code: 21
+2025-04-11 20:48:57.875: Getting key name for scan code: 36
+2025-04-11 20:48:57.875: Getting key name for scan code: 22
+2025-04-11 20:48:57.876: Getting key name for scan code: 6
+2025-04-11 20:48:57.876: Getting key name for scan code: 20
+2025-04-11 20:48:57.876: Getting key name for scan code: 12
+2025-04-11 20:48:57.877: Getting key name for scan code: 13
+2025-04-11 20:48:57.877: Getting key name for scan code: 26
+2025-04-11 20:48:57.877: Getting key name for scan code: 27
+2025-04-11 20:48:57.878: Getting key name for scan code: 1
+2025-04-11 20:48:57.878: Getting key name for scan code: 15
+2025-04-11 20:48:57.878: Getting key name for scan code: 17
+2025-04-11 20:48:57.878: Getting key name for scan code: 31
+2025-04-11 20:48:57.879: Getting key name for scan code: 30
+2025-04-11 20:48:57.879: Getting key name for scan code: 32
+2025-04-11 20:48:57.879: Getting key name for scan code: 256
+2025-04-11 20:48:57.879: UI elements created
+2025-04-11 20:48:57.880: Initializing drivers
+2025-04-11 20:48:57.890: InitializeDrivers starting
+2025-04-11 20:48:57.904: Driver initialization successful
+2025-04-11 20:48:57.905: Drivers initialized successfully
+2025-04-11 20:48:57.928: Mapper created
+2025-04-11 20:48:57.929: Loading configuration
+2025-04-11 20:48:57.930: Updating UI from config
+2025-04-11 20:48:57.931: Translated mouse button scan code 0x100 to 1001
+2025-04-11 20:48:57.933: Refreshing button mappings UI
+2025-04-11 20:48:57.933: Getting key name for scan code: 18
+2025-04-11 20:48:57.934: Getting key name for scan code: 46
+2025-04-11 20:48:57.934: Getting key name for scan code: 49
+2025-04-11 20:48:57.935: Getting key name for scan code: 48
+2025-04-11 20:48:57.935: Getting key name for scan code: 35
+2025-04-11 20:48:57.936: Getting key name for scan code: 21
+2025-04-11 20:48:57.936: Getting key name for scan code: 36
+2025-04-11 20:48:57.936: Getting key name for scan code: 22
+2025-04-11 20:48:57.936: Getting key name for scan code: 6
+2025-04-11 20:48:57.937: Getting key name for scan code: 20
+2025-04-11 20:48:57.937: Getting key name for scan code: 12
+2025-04-11 20:48:57.938: Getting key name for scan code: 13
+2025-04-11 20:48:57.938: Getting key name for scan code: 26
+2025-04-11 20:48:57.938: Getting key name for scan code: 27
+2025-04-11 20:48:57.939: Getting key name for scan code: 1
+2025-04-11 20:48:57.939: Getting key name for scan code: 15
+2025-04-11 20:48:57.939: Getting key name for scan code: 17
+2025-04-11 20:48:57.940: Getting key name for scan code: 31
+2025-04-11 20:48:57.940: Getting key name for scan code: 30
+2025-04-11 20:48:57.940: Getting key name for scan code: 32
+2025-04-11 20:48:57.941: Getting key name for scan code: 1001
+2025-04-11 20:48:57.941: Button mappings UI refreshed
+2025-04-11 20:48:57.941: UI update from config completed
+2025-04-11 20:48:57.941: Configuration loaded
+2025-04-11 20:48:57.945: Window_Loaded completed successfully
+2025-04-11 20:48:57.957: MainWindow created and shown
+2025-04-11 20:49:03.804: Received key press: Space for button A_Button
+2025-04-11 20:49:03.804: Converting key Space to scan code
+2025-04-11 20:49:03.805: Converted to scan code: 57
+2025-04-11 20:49:03.805: Updating button text for A_Button with scan code 57
+2025-04-11 20:49:03.806: Getting key name for scan code: 57
+2025-04-11 20:49:03.806: Updated button text to: A Button → Space
+2025-04-11 20:49:03.806: Applying mapping to Mapper: A_Button -> 57
+2025-04-11 20:49:03.807: Restarting mapper to apply immediate change
+2025-04-11 20:49:03.812: Mapper restarted successfully
+2025-04-11 20:49:28.731: Received key press: C for button B_Button
+2025-04-11 20:49:28.732: Converting key C to scan code
+2025-04-11 20:49:28.732: Using virtual key code: 67 for key C
+2025-04-11 20:49:28.732: Converted to scan code: 67
+2025-04-11 20:49:28.732: Updating button text for B_Button with scan code 67
+2025-04-11 20:49:28.732: Getting key name for scan code: 67
+2025-04-11 20:49:28.733: Updated button text to: B Button → C
+2025-04-11 20:49:28.733: Applying mapping to Mapper: B_Button -> 67
+2025-04-11 20:49:28.733: Restarting mapper to apply immediate change
+2025-04-11 20:49:28.738: Mapper restarted successfully
+2025-04-11 20:49:36.283: Received key press: F for button X_Button
+2025-04-11 20:49:36.283: Converting key F to scan code
+2025-04-11 20:49:36.283: Using virtual key code: 70 for key F
+2025-04-11 20:49:36.284: Converted to scan code: 70
+2025-04-11 20:49:36.284: Updating button text for X_Button with scan code 70
+2025-04-11 20:49:36.284: Getting key name for scan code: 70
+2025-04-11 20:49:36.285: Updated button text to: X Button → F
+2025-04-11 20:49:36.285: Applying mapping to Mapper: X_Button -> 70
+2025-04-11 20:49:36.285: Restarting mapper to apply immediate change
+2025-04-11 20:49:36.290: Mapper restarted successfully
+2025-04-11 20:49:41.155: Received key press: E for button Y_Button
+2025-04-11 20:49:41.156: Converting key E to scan code
+2025-04-11 20:49:41.156: Using virtual key code: 69 for key E
+2025-04-11 20:49:41.157: Converted to scan code: 69
+2025-04-11 20:49:41.157: Updating button text for Y_Button with scan code 69
+2025-04-11 20:49:41.157: Getting key name for scan code: 69
+2025-04-11 20:49:41.157: Updated button text to: Y Button → E
+2025-04-11 20:49:41.157: Applying mapping to Mapper: Y_Button -> 69
+2025-04-11 20:49:41.158: Restarting mapper to apply immediate change
+2025-04-11 20:49:41.163: Mapper restarted successfully
+2025-04-11 20:49:54.583: Received mouse button: Middle Mouse with scan code 1003 for button DPad_Up
+2025-04-11 20:49:54.583: Updating button text for DPad_Up with scan code 1003
+2025-04-11 20:49:54.583: Getting key name for scan code: 1003
+2025-04-11 20:49:54.583: Updated button text to: D Pad Up → Mouse Button 3
+2025-04-11 20:49:54.584: Applying mouse mapping to Mapper: DPad_Up -> 0x102
+2025-04-11 20:49:54.584: Set DPAD_UP to scanCode 0x102 via reflection
+2025-04-11 20:49:54.584: Restarting mapper to apply immediate mouse change
+2025-04-11 20:49:54.589: Mapper restarted successfully after mouse mapping
+2025-04-11 20:50:03.012: Received key press: Tab for button DPad_Down
+2025-04-11 20:50:03.013: Converting key Tab to scan code
+2025-04-11 20:50:03.013: Converted to scan code: 15
+2025-04-11 20:50:03.014: Updating button text for DPad_Down with scan code 15
+2025-04-11 20:50:03.014: Getting key name for scan code: 15
+2025-04-11 20:50:03.014: Updated button text to: D Pad Down → Tab
+2025-04-11 20:50:03.014: Applying mapping to Mapper: DPad_Down -> 15
+2025-04-11 20:50:03.014: Restarting mapper to apply immediate change
+2025-04-11 20:50:03.018: Mapper restarted successfully
+2025-04-11 20:50:10.293: Received key press: V for button DPad_Left
+2025-04-11 20:50:10.293: Converting key V to scan code
+2025-04-11 20:50:10.293: Using virtual key code: 86 for key V
+2025-04-11 20:50:10.293: Converted to scan code: 86
+2025-04-11 20:50:10.294: Updating button text for DPad_Left with scan code 86
+2025-04-11 20:50:10.294: Getting key name for scan code: 86
+2025-04-11 20:50:10.294: Updated button text to: D Pad Left → V
+2025-04-11 20:50:10.294: Applying mapping to Mapper: DPad_Left -> 86
+2025-04-11 20:50:10.295: Restarting mapper to apply immediate change
+2025-04-11 20:50:10.299: Mapper restarted successfully
+2025-04-11 20:50:13.988: Received key press: D3 for button DPad_Right
+2025-04-11 20:50:13.989: Converting key D3 to scan code
+2025-04-11 20:50:13.989: Using virtual key code: 51 for key D3
+2025-04-11 20:50:13.989: Converted to scan code: 51
+2025-04-11 20:50:13.990: Updating button text for DPad_Right with scan code 51
+2025-04-11 20:50:13.990: Getting key name for scan code: 51
+2025-04-11 20:50:13.990: Updated button text to: D Pad Right → D3
+2025-04-11 20:50:13.990: Applying mapping to Mapper: DPad_Right -> 51
+2025-04-11 20:50:13.990: Restarting mapper to apply immediate change
+2025-04-11 20:50:13.995: Mapper restarted successfully
+2025-04-11 20:50:49.183: Saving configuration
+2025-04-11 20:50:49.184: Applying all mappings to ScanCodes
+2025-04-11 20:50:49.184: Translating mouse button 3 to scan code 0x102
+2025-04-11 20:50:49.184: Translating mouse button 1 to scan code 0x100
+2025-04-11 20:50:49.185: Updated mapping: A_Button -> 0x39
+2025-04-11 20:50:49.185: Updated mapping: B_Button -> 0x43
+2025-04-11 20:50:49.185: Updated mapping: X_Button -> 0x46
+2025-04-11 20:50:49.185: Updated mapping: Y_Button -> 0x45
+2025-04-11 20:50:49.186: Updated mapping: LeftBumper -> 0x23
+2025-04-11 20:50:49.186: Updated mapping: RightBumper -> 0x15
+2025-04-11 20:50:49.186: Updated mapping: LeftTrigger -> 0x24
+2025-04-11 20:50:49.186: Updated mapping: RightTrigger -> 0x16
+2025-04-11 20:50:49.187: Updated mapping: LeftStickButton -> 0x6
+2025-04-11 20:50:49.187: Updated mapping: RightStickButton -> 0x14
+2025-04-11 20:50:49.187: Updated mapping: DPad_Up -> 0x102
+2025-04-11 20:50:49.187: Updated mapping: DPad_Down -> 0xF
+2025-04-11 20:50:49.187: Updated mapping: DPad_Left -> 0x56
+2025-04-11 20:50:49.188: Updated mapping: DPad_Right -> 0x33
+2025-04-11 20:50:49.188: Updated mapping: LeftStick_Up -> 0x11
+2025-04-11 20:50:49.188: Updated mapping: LeftStick_Down -> 0x1F
+2025-04-11 20:50:49.188: Updated mapping: LeftStick_Left -> 0x1E
+2025-04-11 20:50:49.189: Updated mapping: LeftStick_Right -> 0x20
+2025-04-11 20:50:49.189: Updated mapping: ToggleMapping -> 0x100
+2025-04-11 20:50:49.189: Updated mapping: Start -> 0x1
+2025-04-11 20:50:49.189: Updated mapping: Back -> 0xF
+2025-04-11 20:50:49.191: Configuration saved successfully
+2025-04-11 20:50:49.191: Restarting mapper to apply changes
+2025-04-11 20:50:49.196: Mapper restarted
+2025-04-11 20:54:00.439: Application starting...
+2025-04-11 20:54:00.442: Event handlers registered
+2025-04-11 20:54:00.446: OnStartup called
+2025-04-11 20:54:00.448: MainWindow constructor starting
+2025-04-11 20:54:00.448: Calling InitializeComponent
+2025-04-11 20:54:00.547: InitializeComponent completed
+2025-04-11 20:54:00.548: Setting up KeyDown handler
+2025-04-11 20:54:00.548: Setting up key mappings
+2025-04-11 20:54:00.550: Initializing key mappings
+2025-04-11 20:54:00.555: Key mappings initialized
+2025-04-11 20:54:00.555: MainWindow constructor completed successfully
+2025-04-11 20:54:00.638: Window_Loaded starting
+2025-04-11 20:54:00.638: Checking for interception.dll
+2025-04-11 20:54:00.639: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 20:54:00.639: interception.dll found
+2025-04-11 20:54:00.640: Creating UI elements
+2025-04-11 20:54:00.642: Getting key name for scan code: 37
+2025-04-11 20:54:00.642: Getting key name for scan code: 24
+2025-04-11 20:54:00.642: Getting key name for scan code: 38
+2025-04-11 20:54:00.642: Getting key name for scan code: 23
+2025-04-11 20:54:00.643: Getting key name for scan code: 35
+2025-04-11 20:54:00.643: Getting key name for scan code: 21
+2025-04-11 20:54:00.643: Getting key name for scan code: 36
+2025-04-11 20:54:00.643: Getting key name for scan code: 22
+2025-04-11 20:54:00.644: Getting key name for scan code: 6
+2025-04-11 20:54:00.645: Getting key name for scan code: 20
+2025-04-11 20:54:00.645: Getting key name for scan code: 12
+2025-04-11 20:54:00.645: Getting key name for scan code: 13
+2025-04-11 20:54:00.645: Getting key name for scan code: 26
+2025-04-11 20:54:00.645: Getting key name for scan code: 27
+2025-04-11 20:54:00.646: Getting key name for scan code: 1
+2025-04-11 20:54:00.646: Getting key name for scan code: 15
+2025-04-11 20:54:00.646: Getting key name for scan code: 17
+2025-04-11 20:54:00.646: Getting key name for scan code: 31
+2025-04-11 20:54:00.647: Getting key name for scan code: 30
+2025-04-11 20:54:00.647: Getting key name for scan code: 32
+2025-04-11 20:54:00.647: Getting key name for scan code: 256
+2025-04-11 20:54:00.647: UI elements created
+2025-04-11 20:54:00.648: Initializing drivers
+2025-04-11 20:54:00.683: InitializeDrivers starting
+2025-04-11 20:54:00.706: Driver initialization successful
+2025-04-11 20:54:00.706: Drivers initialized successfully
+2025-04-11 20:54:00.754: Mapper created
+2025-04-11 20:54:00.754: Loading configuration
+2025-04-11 20:54:00.756: Updating UI from config
+2025-04-11 20:54:00.757: Refreshing button mappings UI
+2025-04-11 20:54:00.758: Getting key name for scan code: 57
+2025-04-11 20:54:00.758: Getting key name for scan code: 67
+2025-04-11 20:54:00.759: Getting key name for scan code: 70
+2025-04-11 20:54:00.759: Getting key name for scan code: 69
+2025-04-11 20:54:00.759: Getting key name for scan code: 35
+2025-04-11 20:54:00.760: Getting key name for scan code: 21
+2025-04-11 20:54:00.760: Getting key name for scan code: 36
+2025-04-11 20:54:00.760: Getting key name for scan code: 22
+2025-04-11 20:54:00.760: Getting key name for scan code: 6
+2025-04-11 20:54:00.761: Getting key name for scan code: 20
+2025-04-11 20:54:00.762: Getting key name for scan code: 1003
+2025-04-11 20:54:00.762: Getting key name for scan code: 15
+2025-04-11 20:54:00.763: Getting key name for scan code: 86
+2025-04-11 20:54:00.763: Getting key name for scan code: 51
+2025-04-11 20:54:00.763: Getting key name for scan code: 1
+2025-04-11 20:54:00.763: Getting key name for scan code: 15
+2025-04-11 20:54:00.764: Getting key name for scan code: 17
+2025-04-11 20:54:00.764: Getting key name for scan code: 31
+2025-04-11 20:54:00.764: Getting key name for scan code: 30
+2025-04-11 20:54:00.765: Getting key name for scan code: 32
+2025-04-11 20:54:00.765: Getting key name for scan code: 1001
+2025-04-11 20:54:00.765: Button mappings UI refreshed
+2025-04-11 20:54:00.766: UI update from config completed
+2025-04-11 20:54:00.766: Configuration loaded
+2025-04-11 20:54:00.771: Window_Loaded completed successfully
+2025-04-11 20:54:00.783: MainWindow created and shown
+2025-04-11 20:54:07.647: Saving configuration
+2025-04-11 20:54:07.647: Applying all mappings to ScanCodes
+2025-04-11 20:54:07.647: Translating mouse button 3 to scan code 0x102
+2025-04-11 20:54:07.647: Translating mouse button 1 to scan code 0x100
+2025-04-11 20:54:07.648: Updated mapping: A_Button -> 0x39
+2025-04-11 20:54:07.648: Updated mapping: B_Button -> 0x43
+2025-04-11 20:54:07.648: Updated mapping: X_Button -> 0x46
+2025-04-11 20:54:07.648: Updated mapping: Y_Button -> 0x45
+2025-04-11 20:54:07.649: Updated mapping: LeftBumper -> 0x23
+2025-04-11 20:54:07.649: Updated mapping: RightBumper -> 0x15
+2025-04-11 20:54:07.649: Updated mapping: LeftTrigger -> 0x24
+2025-04-11 20:54:07.649: Updated mapping: RightTrigger -> 0x16
+2025-04-11 20:54:07.649: Updated mapping: LeftStickButton -> 0x6
+2025-04-11 20:54:07.650: Updated mapping: RightStickButton -> 0x14
+2025-04-11 20:54:07.650: Updated mapping: DPad_Up -> 0x102
+2025-04-11 20:54:07.650: Updated mapping: DPad_Down -> 0xF
+2025-04-11 20:54:07.650: Updated mapping: DPad_Left -> 0x56
+2025-04-11 20:54:07.650: Updated mapping: DPad_Right -> 0x33
+2025-04-11 20:54:07.651: Updated mapping: LeftStick_Up -> 0x11
+2025-04-11 20:54:07.651: Updated mapping: LeftStick_Down -> 0x1F
+2025-04-11 20:54:07.651: Updated mapping: LeftStick_Left -> 0x1E
+2025-04-11 20:54:07.651: Updated mapping: LeftStick_Right -> 0x20
+2025-04-11 20:54:07.651: Updated mapping: ToggleMapping -> 0x100
+2025-04-11 20:54:07.651: Updated mapping: Start -> 0x1
+2025-04-11 20:54:07.652: Updated mapping: Back -> 0xF
+2025-04-11 20:54:07.654: Configuration saved successfully
+2025-04-11 20:54:07.654: Restarting mapper to apply changes
+2025-04-11 20:54:07.659: Mapper restarted
+2025-04-11 20:57:58.489: Application starting...
+2025-04-11 20:57:58.493: Event handlers registered
+2025-04-11 20:57:58.497: OnStartup called
+2025-04-11 20:57:58.499: MainWindow constructor starting
+2025-04-11 20:57:58.500: Calling InitializeComponent
+2025-04-11 20:57:58.597: InitializeComponent completed
+2025-04-11 20:57:58.598: Setting up KeyDown handler
+2025-04-11 20:57:58.598: Setting up key mappings
+2025-04-11 20:57:58.600: Initializing key mappings
+2025-04-11 20:57:58.605: Key mappings initialized
+2025-04-11 20:57:58.605: MainWindow constructor completed successfully
+2025-04-11 20:57:58.689: Window_Loaded starting
+2025-04-11 20:57:58.689: Checking for interception.dll
+2025-04-11 20:57:58.690: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 20:57:58.690: interception.dll found
+2025-04-11 20:57:58.690: Creating UI elements
+2025-04-11 20:57:58.692: Getting key name for scan code: 37
+2025-04-11 20:57:58.693: Getting key name for scan code: 24
+2025-04-11 20:57:58.693: Getting key name for scan code: 38
+2025-04-11 20:57:58.693: Getting key name for scan code: 23
+2025-04-11 20:57:58.694: Getting key name for scan code: 35
+2025-04-11 20:57:58.694: Getting key name for scan code: 21
+2025-04-11 20:57:58.694: Getting key name for scan code: 36
+2025-04-11 20:57:58.694: Getting key name for scan code: 22
+2025-04-11 20:57:58.695: Getting key name for scan code: 6
+2025-04-11 20:57:58.695: Getting key name for scan code: 20
+2025-04-11 20:57:58.695: Getting key name for scan code: 12
+2025-04-11 20:57:58.695: Getting key name for scan code: 13
+2025-04-11 20:57:58.696: Getting key name for scan code: 26
+2025-04-11 20:57:58.696: Getting key name for scan code: 27
+2025-04-11 20:57:58.696: Getting key name for scan code: 1
+2025-04-11 20:57:58.696: Getting key name for scan code: 15
+2025-04-11 20:57:58.697: Getting key name for scan code: 17
+2025-04-11 20:57:58.697: Getting key name for scan code: 31
+2025-04-11 20:57:58.698: Getting key name for scan code: 30
+2025-04-11 20:57:58.698: Getting key name for scan code: 32
+2025-04-11 20:57:58.698: Getting key name for scan code: 256
+2025-04-11 20:57:58.698: UI elements created
+2025-04-11 20:57:58.699: Initializing drivers
+2025-04-11 20:57:58.708: InitializeDrivers starting
+2025-04-11 20:57:58.721: Driver initialization successful
+2025-04-11 20:57:58.722: Drivers initialized successfully
+2025-04-11 20:57:58.745: Mapper created
+2025-04-11 20:57:58.745: Loading configuration
+2025-04-11 20:57:58.747: Updating UI from config
+2025-04-11 20:57:58.747: Found 21 mappings in the config file
+2025-04-11 20:57:58.747: Loading mapping for A_Button: 0x39
+2025-04-11 20:57:58.748: Loading mapping for B_Button: 0x43
+2025-04-11 20:57:58.748: Loading mapping for X_Button: 0x46
+2025-04-11 20:57:58.748: Loading mapping for Y_Button: 0x45
+2025-04-11 20:57:58.748: Loading mapping for LeftBumper: 0x23
+2025-04-11 20:57:58.749: Loading mapping for RightBumper: 0x15
+2025-04-11 20:57:58.749: Loading mapping for LeftTrigger: 0x24
+2025-04-11 20:57:58.749: Loading mapping for RightTrigger: 0x16
+2025-04-11 20:57:58.750: Loading mapping for LeftStickButton: 0x6
+2025-04-11 20:57:58.750: Loading mapping for RightStickButton: 0x14
+2025-04-11 20:57:58.750: Loading mapping for DPad_Up: 0x3EB
+2025-04-11 20:57:58.750: Loading mapping for DPad_Down: 0xF
+2025-04-11 20:57:58.750: Loading mapping for DPad_Left: 0x56
+2025-04-11 20:57:58.751: Loading mapping for DPad_Right: 0x33
+2025-04-11 20:57:58.751: Loading mapping for LeftStick_Up: 0x11
+2025-04-11 20:57:58.751: Loading mapping for LeftStick_Down: 0x1F
+2025-04-11 20:57:58.751: Loading mapping for LeftStick_Left: 0x1E
+2025-04-11 20:57:58.752: Loading mapping for LeftStick_Right: 0x20
+2025-04-11 20:57:58.752: Loading mapping for ToggleMapping: 0x3E9
+2025-04-11 20:57:58.752: Loading mapping for Start: 0x1
+2025-04-11 20:57:58.752: Loading mapping for Back: 0xF
+2025-04-11 20:57:58.753: Refreshing button mappings UI
+2025-04-11 20:57:58.753: Getting key name for scan code: 57
+2025-04-11 20:57:58.754: Getting key name for scan code: 67
+2025-04-11 20:57:58.754: Getting key name for scan code: 70
+2025-04-11 20:57:58.754: Getting key name for scan code: 69
+2025-04-11 20:57:58.755: Getting key name for scan code: 35
+2025-04-11 20:57:58.755: Getting key name for scan code: 21
+2025-04-11 20:57:58.755: Getting key name for scan code: 36
+2025-04-11 20:57:58.755: Getting key name for scan code: 22
+2025-04-11 20:57:58.756: Getting key name for scan code: 6
+2025-04-11 20:57:58.756: Getting key name for scan code: 20
+2025-04-11 20:57:58.756: Getting key name for scan code: 1003
+2025-04-11 20:57:58.757: Getting key name for scan code: 15
+2025-04-11 20:57:58.757: Getting key name for scan code: 86
+2025-04-11 20:57:58.757: Getting key name for scan code: 51
+2025-04-11 20:57:58.757: Getting key name for scan code: 1
+2025-04-11 20:57:58.758: Getting key name for scan code: 15
+2025-04-11 20:57:58.758: Getting key name for scan code: 17
+2025-04-11 20:57:58.758: Getting key name for scan code: 31
+2025-04-11 20:57:58.758: Getting key name for scan code: 30
+2025-04-11 20:57:58.759: Getting key name for scan code: 32
+2025-04-11 20:57:58.759: Getting key name for scan code: 1001
+2025-04-11 20:57:58.759: Button mappings UI refreshed
+2025-04-11 20:57:58.759: Restarting mapper to apply loaded config
+2025-04-11 20:57:58.766: Mapper restarted after config load
+2025-04-11 20:57:58.766: UI update from config completed
+2025-04-11 20:57:58.766: Configuration loaded
+2025-04-11 20:57:58.772: Window_Loaded completed successfully
+2025-04-11 20:57:58.787: MainWindow created and shown
+2025-04-11 20:58:22.152: Applying button mappings
+2025-04-11 20:58:22.155: Configuration saved automatically
+2025-04-11 20:58:22.155: Restarting mapper to apply changes
+2025-04-11 20:58:22.159: Mapper restarted
+2025-04-11 20:58:22.159: Mappings applied successfully
+2025-04-11 20:58:38.391: Applying button mappings
+2025-04-11 20:58:38.392: Configuration saved automatically
+2025-04-11 20:58:38.393: Restarting mapper to apply changes
+2025-04-11 20:58:38.396: Mapper restarted
+2025-04-11 20:58:38.397: Mappings applied successfully
+2025-04-11 20:58:42.960: Received key press: LWin for button A_Button
+2025-04-11 20:58:42.961: Converted virtual key 91 to scan code 91
+2025-04-11 20:58:42.961: Using hardware scan code: 0x5B for key LWin
+2025-04-11 20:58:42.963: Updated button text to: A Button → LWin
+2025-04-11 20:58:42.963: Applying key mapping to Mapper: A_Button -> 0x5B
+2025-04-11 20:58:42.963: Configuration saved automatically
+2025-04-11 20:58:42.964: Restarting mapper to apply changes
+2025-04-11 20:58:42.968: Mapper restarted
+2025-04-11 21:24:26.540: Application starting...
+2025-04-11 21:24:26.543: Event handlers registered
+2025-04-11 21:24:26.547: OnStartup called
+2025-04-11 21:24:26.550: MainWindow constructor starting
+2025-04-11 21:24:26.550: Calling InitializeComponent
+2025-04-11 21:24:26.648: InitializeComponent completed
+2025-04-11 21:24:26.648: Setting up KeyDown handler
+2025-04-11 21:24:26.649: Setting up key mappings
+2025-04-11 21:24:26.652: MainWindow constructor completed successfully
+2025-04-11 21:24:26.736: Window_Loaded starting
+2025-04-11 21:24:26.737: Checking for interception.dll
+2025-04-11 21:24:26.738: Looking for DLL at: C:\Users\nawfle\Documents\zxma one\bin\Debug\net472\interception.dll
+2025-04-11 21:24:26.738: interception.dll found
+2025-04-11 21:24:26.738: Creating UI elements
+2025-04-11 21:24:26.739: UI elements created
+2025-04-11 21:24:26.739: Initializing drivers
+2025-04-11 21:24:26.748: InitializeDrivers starting
+2025-04-11 21:24:26.759: Driver initialization successful
+2025-04-11 21:24:26.759: Drivers initialized successfully
+2025-04-11 21:24:26.791: Mapper created
+2025-04-11 21:24:26.792: Loading configuration
+2025-04-11 21:24:26.794: Configuration loaded
+2025-04-11 21:24:26.800: Window_Loaded completed successfully
+2025-04-11 21:24:26.805: MainWindow created and shown
+2025-04-16 11:40:48.055: Application starting...
+2025-04-16 11:40:48.058: Event handlers registered
+2025-04-16 11:40:48.062: OnStartup called
+2025-04-16 11:40:48.062: No other instance found. Continuing startup.
+2025-04-16 11:40:48.065: MainWindow constructor starting
+2025-04-16 11:40:48.066: Calling InitializeComponent
+2025-04-16 11:40:48.203: InitializeComponent completed
+2025-04-16 11:40:48.203: Setting up KeyDown handler
+2025-04-16 11:40:48.203: Setting up key mappings
+2025-04-16 11:40:48.212: MainWindow constructor completed successfully
+2025-04-16 11:40:48.309: Registering global F4 hotkey
+2025-04-16 11:40:48.309: Global F4 hotkey registered successfully
+2025-04-16 11:40:48.353: Window_Loaded starting
+2025-04-16 11:40:48.353: Checking for interception.dll
+2025-04-16 11:40:48.353: Looking for DLL at: C:\Users\nawfle\Documents\zxma one - Copy\bin\Debug\net472\interception.dll
+2025-04-16 11:40:48.354: interception.dll found
+2025-04-16 11:40:48.354: Initializing drivers
+2025-04-16 11:40:48.503: InitializeDrivers starting
+2025-04-16 11:40:48.532: Driver initialization successful
+2025-04-16 11:40:48.532: Drivers initialized successfully
+2025-04-16 11:40:48.616: Mapper created
+2025-04-16 11:40:48.616: Loading configuration
+2025-04-16 11:40:48.618: Configuration loaded
+2025-04-16 11:40:48.623: Window_Loaded completed successfully
+2025-04-16 11:40:48.706: MainWindow created and shown
+2025-04-16 11:40:50.825: Global F4 hotkey detected
+2025-04-16 11:40:50.825: Toggling mapper state via global hotkey
+2025-04-16 11:40:50.826: Mapper functionality enabled
+2025-04-16 11:40:51.976: Global F4 hotkey detected
+2025-04-16 11:40:51.976: Toggling mapper state via global hotkey
+2025-04-16 11:40:51.977: Mapper functionality disabled
+2025-04-16 11:40:59.887: Auto-loading all configurations...
+2025-04-16 11:40:59.888: All configurations loaded successfully
+2025-04-16 11:41:01.385: Auto-loading all configurations...
+2025-04-16 11:41:01.385: All configurations loaded successfully
+2025-04-16 11:41:01.681: Auto-loading all configurations...
+2025-04-16 11:41:01.682: All configurations loaded successfully
+2025-04-16 11:41:01.882: Auto-loading all configurations...
+2025-04-16 11:41:01.883: All configurations loaded successfully
+2025-04-16 11:41:02.077: Auto-loading all configurations...
+2025-04-16 11:41:02.078: All configurations loaded successfully
+2025-04-16 11:41:06.073: Global F4 hotkey detected
+2025-04-16 11:41:06.073: Toggling mapper state via global hotkey
+2025-04-16 11:41:06.074: Mapper functionality enabled
+2025-04-16 11:41:11.954: Global F4 hotkey detected
+2025-04-16 11:41:11.954: Toggling mapper state via global hotkey
+2025-04-16 11:41:11.955: Mapper functionality disabled
+2025-04-16 11:41:39.094: Auto-loading all configurations...
+2025-04-16 11:41:39.095: All configurations loaded successfully
+2025-04-16 11:41:39.441: Auto-loading all configurations...
+2025-04-16 11:41:39.442: All configurations loaded successfully
+2025-04-16 11:42:52.866: Global F4 hotkey detected
+2025-04-16 11:42:52.866: Toggling mapper state via global hotkey
+2025-04-16 11:42:52.867: Mapper functionality enabled
+2025-04-16 11:43:03.982: Global F4 hotkey detected
+2025-04-16 11:43:03.982: Toggling mapper state via global hotkey
+2025-04-16 11:43:03.982: Mapper functionality disabled
+2025-04-16 11:43:17.054: Global F4 hotkey detected
+2025-04-16 11:43:17.054: Toggling mapper state via global hotkey
+2025-04-16 11:43:17.055: Mapper functionality enabled
+2025-04-16 11:47:18.248: Global F4 hotkey detected
+2025-04-16 11:47:18.249: Toggling mapper state via global hotkey
+2025-04-16 11:47:18.249: Mapper functionality disabled
+2025-04-16 11:47:29.256: Global F4 hotkey detected
+2025-04-16 11:47:29.257: Toggling mapper state via global hotkey
+2025-04-16 11:47:29.257: Mapper functionality enabled
+2025-04-16 11:47:47.929: Global F4 hotkey detected
+2025-04-16 11:47:47.929: Toggling mapper state via global hotkey
+2025-04-16 11:47:47.930: Mapper functionality disabled
+2025-04-16 11:48:06.044: OnExit called
+2025-04-16 11:50:57.699: Application starting...
+2025-04-16 11:50:57.702: Event handlers registered
+2025-04-16 11:50:57.706: OnStartup called
+2025-04-16 11:50:57.707: No other instance found. Continuing startup.
+2025-04-16 11:50:57.709: MainWindow constructor starting
+2025-04-16 11:50:57.709: Calling InitializeComponent
+2025-04-16 11:50:57.855: InitializeComponent completed
+2025-04-16 11:50:57.855: Setting up KeyDown handler
+2025-04-16 11:50:57.856: Setting up key mappings
+2025-04-16 11:50:57.868: MainWindow constructor completed successfully
+2025-04-16 11:50:57.939: Registering global F4 hotkey
+2025-04-16 11:50:57.940: Global F4 hotkey registered successfully
+2025-04-16 11:50:57.986: Window_Loaded starting
+2025-04-16 11:50:57.986: Checking for interception.dll
+2025-04-16 11:50:57.986: Looking for DLL at: C:\Users\nawfle\Documents\zxma one - Copy\bin\Debug\net472\interception.dll
+2025-04-16 11:50:57.986: interception.dll found
+2025-04-16 11:50:57.986: Initializing drivers
+2025-04-16 11:50:58.000: InitializeDrivers starting
+2025-04-16 11:50:58.007: Driver initialization successful
+2025-04-16 11:50:58.008: Drivers initialized successfully
+2025-04-16 11:50:58.037: Mapper created
+2025-04-16 11:50:58.037: Loading configuration
+2025-04-16 11:50:58.040: Configuration loaded
+2025-04-16 11:50:58.046: Window_Loaded completed successfully
+2025-04-16 11:50:58.147: MainWindow created and shown
+2025-04-16 11:50:59.936: Global F4 hotkey detected
+2025-04-16 11:50:59.937: Toggling mapper state via global hotkey
+2025-04-16 11:50:59.937: Mapper functionality enabled
+2025-04-16 11:51:00.975: Global F4 hotkey detected
+2025-04-16 11:51:00.976: Toggling mapper state via global hotkey
+2025-04-16 11:51:00.976: Mapper functionality disabled
+2025-04-16 11:51:03.136: Auto-loading all configurations...
+2025-04-16 11:51:03.137: All configurations loaded successfully
+2025-04-16 11:51:08.136: Global F4 hotkey detected
+2025-04-16 11:51:08.137: Toggling mapper state via global hotkey
+2025-04-16 11:51:08.137: Mapper functionality enabled
+2025-04-16 11:51:13.395: Global F4 hotkey detected
+2025-04-16 11:51:13.396: Toggling mapper state via global hotkey
+2025-04-16 11:51:13.396: Mapper functionality disabled
+2025-04-16 11:51:30.137: Global F4 hotkey detected
+2025-04-16 11:51:30.138: Toggling mapper state via global hotkey
+2025-04-16 11:51:30.138: Mapper functionality enabled
+2025-04-16 11:51:37.785: Global F4 hotkey detected
+2025-04-16 11:51:37.786: Toggling mapper state via global hotkey
+2025-04-16 11:51:37.787: Mapper functionality disabled
+2025-04-16 11:51:44.594: Global F4 hotkey detected
+2025-04-16 11:51:44.594: Toggling mapper state via global hotkey
+2025-04-16 11:51:44.595: Mapper functionality enabled
+2025-04-16 11:52:05.515: Global F4 hotkey detected
+2025-04-16 11:52:05.515: Toggling mapper state via global hotkey
+2025-04-16 11:52:05.516: Mapper functionality disabled
+2025-04-16 11:52:12.450: Global F4 hotkey detected
+2025-04-16 11:52:12.451: Toggling mapper state via global hotkey
+2025-04-16 11:52:12.451: Mapper functionality enabled
+2025-04-16 11:52:36.172: Global F4 hotkey detected
+2025-04-16 11:52:36.172: Toggling mapper state via global hotkey
+2025-04-16 11:52:36.172: Mapper functionality disabled
+2025-04-16 11:52:44.908: Global F4 hotkey detected
+2025-04-16 11:52:44.909: Toggling mapper state via global hotkey
+2025-04-16 11:52:44.909: Mapper functionality enabled
+2025-04-16 11:52:55.365: Global F4 hotkey detected
+2025-04-16 11:52:55.365: Toggling mapper state via global hotkey
+2025-04-16 11:52:55.365: Mapper functionality disabled
+2025-04-16 11:53:14.637: Global F4 hotkey detected
+2025-04-16 11:53:14.637: Toggling mapper state via global hotkey
+2025-04-16 11:53:14.637: Mapper functionality enabled
+2025-04-16 11:53:41.006: Global F4 hotkey detected
+2025-04-16 11:53:41.006: Toggling mapper state via global hotkey
+2025-04-16 11:53:41.006: Mapper functionality disabled
+2025-04-16 11:53:43.840: Auto-saving all configurations...
+2025-04-16 11:53:43.846: All configurations saved successfully
+2025-04-16 11:53:49.849: OnExit called
+2025-04-16 11:54:42.020: Application starting...
+2025-04-16 11:54:42.024: Event handlers registered
+2025-04-16 11:54:42.030: OnStartup called
+2025-04-16 11:54:42.030: No other instance found. Continuing startup.
+2025-04-16 11:54:42.033: MainWindow constructor starting
+2025-04-16 11:54:42.033: Calling InitializeComponent
+2025-04-16 11:54:42.172: InitializeComponent completed
+2025-04-16 11:54:42.173: Setting up KeyDown handler
+2025-04-16 11:54:42.173: Setting up key mappings
+2025-04-16 11:54:42.182: MainWindow constructor completed successfully
+2025-04-16 11:54:42.249: Registering global F4 hotkey
+2025-04-16 11:54:42.249: Global F4 hotkey registered successfully
+2025-04-16 11:54:42.293: Window_Loaded starting
+2025-04-16 11:54:42.293: Checking for interception.dll
+2025-04-16 11:54:42.294: Looking for DLL at: C:\Users\nawfle\Documents\zxma one - Copy\bin\Debug\net472\interception.dll
+2025-04-16 11:54:42.294: interception.dll found
+2025-04-16 11:54:42.294: Initializing drivers
+2025-04-16 11:54:42.304: InitializeDrivers starting
+2025-04-16 11:54:42.311: Driver initialization successful
+2025-04-16 11:54:42.311: Drivers initialized successfully
+2025-04-16 11:54:42.338: Mapper created
+2025-04-16 11:54:42.339: Loading configuration
+2025-04-16 11:54:42.342: Configuration loaded
+2025-04-16 11:54:42.347: Window_Loaded completed successfully
+2025-04-16 11:54:42.435: MainWindow created and shown
+2025-04-16 11:54:43.721: Global F4 hotkey detected
+2025-04-16 11:54:43.721: Toggling mapper state via global hotkey
+2025-04-16 11:54:43.722: Mapper functionality enabled
+2025-04-16 11:54:44.232: Global F4 hotkey detected
+2025-04-16 11:54:44.233: Toggling mapper state via global hotkey
+2025-04-16 11:54:44.233: Mapper functionality disabled
+2025-04-16 11:54:45.890: Auto-loading all configurations...
+2025-04-16 11:54:45.891: All configurations loaded successfully
+2025-04-16 11:54:46.584: Auto-loading all configurations...
+2025-04-16 11:54:46.585: All configurations loaded successfully
+2025-04-16 11:54:48.346: OnExit called
+2025-04-16 12:01:59.764: Application starting...
+2025-04-16 12:01:59.766: Event handlers registered
+2025-04-16 12:01:59.771: OnStartup called
+2025-04-16 12:01:59.771: No other instance found. Continuing startup.
+2025-04-16 12:01:59.773: MainWindow constructor starting
+2025-04-16 12:01:59.774: Calling InitializeComponent
+2025-04-16 12:01:59.891: InitializeComponent completed
+2025-04-16 12:01:59.891: Setting up KeyDown handler
+2025-04-16 12:01:59.891: Setting up key mappings
+2025-04-16 12:01:59.900: MainWindow constructor completed successfully
+2025-04-16 12:01:59.961: Registering global F4 hotkey
+2025-04-16 12:01:59.962: Global F4 hotkey registered successfully
+2025-04-16 12:01:59.999: Window_Loaded starting
+2025-04-16 12:01:59.999: Checking for interception.dll
+2025-04-16 12:02:00.000: Looking for DLL at: C:\Users\nawfle\Documents\zxma one - Copy\bin\Debug\net472\interception.dll
+2025-04-16 12:02:00.000: interception.dll found
+2025-04-16 12:02:00.000: Initializing drivers
+2025-04-16 12:02:00.009: InitializeDrivers starting
+2025-04-16 12:02:00.015: Driver initialization successful
+2025-04-16 12:02:00.015: Drivers initialized successfully
+2025-04-16 12:02:00.039: Mapper created
+2025-04-16 12:02:00.039: Loading configuration
+2025-04-16 12:02:00.042: Configuration loaded
+2025-04-16 12:02:00.048: Window_Loaded completed successfully
+2025-04-16 12:02:00.138: MainWindow created and shown
+2025-04-16 12:02:01.634: Global F4 hotkey detected
+2025-04-16 12:02:01.635: Toggling mapper state via global hotkey
+2025-04-16 12:02:01.635: Mapper functionality enabled
+2025-04-16 12:02:02.729: Global F4 hotkey detected
+2025-04-16 12:02:02.729: Toggling mapper state via global hotkey
+2025-04-16 12:02:02.730: Mapper functionality disabled
+2025-04-16 12:02:04.236: Auto-loading all configurations...
+2025-04-16 12:02:04.237: All configurations loaded successfully
+2025-04-16 12:02:38.410: Global F4 hotkey detected
+2025-04-16 12:02:38.410: Toggling mapper state via global hotkey
+2025-04-16 12:02:38.411: Mapper functionality enabled
+2025-04-16 12:02:46.867: Global F4 hotkey detected
+2025-04-16 12:02:46.867: Toggling mapper state via global hotkey
+2025-04-16 12:02:46.868: Mapper functionality disabled
+2025-04-16 12:03:09.492: Global F4 hotkey detected
+2025-04-16 12:03:09.493: Toggling mapper state via global hotkey
+2025-04-16 12:03:09.493: Mapper functionality enabled
+2025-04-16 12:03:57.830: Global F4 hotkey detected
+2025-04-16 12:03:57.830: Toggling mapper state via global hotkey
+2025-04-16 12:03:57.831: Mapper functionality disabled
+2025-04-16 12:06:48.385: OnExit called
+2025-04-16 12:08:37.283: Application starting...
+2025-04-16 12:08:37.286: Event handlers registered
+2025-04-16 12:08:37.291: OnStartup called
+2025-04-16 12:08:37.292: No other instance found. Continuing startup.
+2025-04-16 12:08:37.295: MainWindow constructor starting
+2025-04-16 12:08:37.296: Calling InitializeComponent
+2025-04-16 12:08:37.440: InitializeComponent completed
+2025-04-16 12:08:37.440: Setting up KeyDown handler
+2025-04-16 12:08:37.440: Setting up key mappings
+2025-04-16 12:08:37.449: MainWindow constructor completed successfully
+2025-04-16 12:08:37.512: Registering global F4 hotkey
+2025-04-16 12:08:37.512: Global F4 hotkey registered successfully
+2025-04-16 12:08:37.557: Window_Loaded starting
+2025-04-16 12:08:37.558: Checking for interception.dll
+2025-04-16 12:08:37.558: Looking for DLL at: C:\Users\nawfle\Documents\zxma one - Copy\bin\Debug\net472\interception.dll
+2025-04-16 12:08:37.558: interception.dll found
+2025-04-16 12:08:37.558: Initializing drivers
+2025-04-16 12:08:37.570: InitializeDrivers starting
+2025-04-16 12:08:37.576: Driver initialization successful
+2025-04-16 12:08:37.577: Drivers initialized successfully
+2025-04-16 12:08:37.604: Mapper created
+2025-04-16 12:08:37.604: Loading configuration
+2025-04-16 12:08:37.607: Configuration loaded
+2025-04-16 12:08:37.612: Window_Loaded completed successfully
+2025-04-16 12:08:37.710: MainWindow created and shown
+2025-04-16 12:08:39.113: Global F4 hotkey detected
+2025-04-16 12:08:39.113: Toggling mapper state via global hotkey
+2025-04-16 12:08:39.114: Mapper functionality enabled
+2025-04-16 12:08:39.504: Global F4 hotkey detected
+2025-04-16 12:08:39.505: Toggling mapper state via global hotkey
+2025-04-16 12:08:39.505: Mapper functionality disabled
+2025-04-16 12:08:40.980: Auto-loading all configurations...
+2025-04-16 12:08:40.981: All configurations loaded successfully
+2025-04-16 12:08:47.336: Global F4 hotkey detected
+2025-04-16 12:08:47.337: Toggling mapper state via global hotkey
+2025-04-16 12:08:47.337: Mapper functionality enabled
+2025-04-16 12:08:58.753: Global F4 hotkey detected
+2025-04-16 12:08:58.755: Toggling mapper state via global hotkey
+2025-04-16 12:08:58.755: Mapper functionality disabled
+2025-04-16 12:09:09.665: Global F4 hotkey detected
+2025-04-16 12:09:09.666: Toggling mapper state via global hotkey
+2025-04-16 12:09:09.666: Mapper functionality enabled
+2025-04-16 12:09:12.674: Global F4 hotkey detected
+2025-04-16 12:09:12.675: Toggling mapper state via global hotkey
+2025-04-16 12:09:12.675: Mapper functionality disabled
+2025-04-16 12:09:24.177: Global F4 hotkey detected
+2025-04-16 12:09:24.178: Toggling mapper state via global hotkey
+2025-04-16 12:09:24.178: Mapper functionality enabled
+2025-04-16 12:10:01.315: Global F4 hotkey detected
+2025-04-16 12:10:01.316: Toggling mapper state via global hotkey
+2025-04-16 12:10:01.316: Mapper functionality disabled
+2025-04-16 12:10:17.948: Global F4 hotkey detected
+2025-04-16 12:10:17.949: Toggling mapper state via global hotkey
+2025-04-16 12:10:17.949: Mapper functionality enabled
+2025-04-16 12:10:32.084: Global F4 hotkey detected
+2025-04-16 12:10:32.085: Toggling mapper state via global hotkey
+2025-04-16 12:10:32.085: Mapper functionality disabled
+2025-04-16 12:10:48.766: Global F4 hotkey detected
+2025-04-16 12:10:48.766: Toggling mapper state via global hotkey
+2025-04-16 12:10:48.767: Mapper functionality enabled
+2025-04-16 12:10:51.926: Global F4 hotkey detected
+2025-04-16 12:10:51.926: Toggling mapper state via global hotkey
+2025-04-16 12:10:51.926: Mapper functionality disabled
+2025-04-16 12:11:09.254: Global F4 hotkey detected
+2025-04-16 12:11:09.255: Toggling mapper state via global hotkey
+2025-04-16 12:11:09.255: Mapper functionality enabled
+2025-04-16 12:11:12.366: Global F4 hotkey detected
+2025-04-16 12:11:12.367: Toggling mapper state via global hotkey
+2025-04-16 12:11:12.367: Mapper functionality disabled
+2025-04-16 12:11:14.503: Global F4 hotkey detected
+2025-04-16 12:11:14.503: Toggling mapper state via global hotkey
+2025-04-16 12:11:14.504: Mapper functionality enabled
+2025-04-16 12:11:16.927: Global F4 hotkey detected
+2025-04-16 12:11:16.928: Toggling mapper state via global hotkey
+2025-04-16 12:11:16.928: Mapper functionality disabled
+2025-04-16 12:11:20.599: Global F4 hotkey detected
+2025-04-16 12:11:20.600: Toggling mapper state via global hotkey
+2025-04-16 12:11:20.600: Mapper functionality enabled
+2025-04-16 12:11:22.408: Global F4 hotkey detected
+2025-04-16 12:11:22.409: Toggling mapper state via global hotkey
+2025-04-16 12:11:22.409: Mapper functionality disabled
+2025-04-16 12:11:28.287: Global F4 hotkey detected
+2025-04-16 12:11:28.288: Toggling mapper state via global hotkey
+2025-04-16 12:11:28.288: Mapper functionality enabled
+2025-04-16 12:11:29.959: Global F4 hotkey detected
+2025-04-16 12:11:29.960: Toggling mapper state via global hotkey
+2025-04-16 12:11:29.960: Mapper functionality disabled
+2025-04-16 12:11:51.579: OnExit called
+2025-04-16 12:13:38.656: Application starting...
+2025-04-16 12:13:38.659: Event handlers registered
+2025-04-16 12:13:38.664: OnStartup called
+2025-04-16 12:13:38.664: No other instance found. Continuing startup.
+2025-04-16 12:13:38.667: MainWindow constructor starting
+2025-04-16 12:13:38.668: Calling InitializeComponent
+2025-04-16 12:13:38.816: InitializeComponent completed
+2025-04-16 12:13:38.817: Setting up KeyDown handler
+2025-04-16 12:13:38.817: Setting up key mappings
+2025-04-16 12:13:38.826: MainWindow constructor completed successfully
+2025-04-16 12:13:38.894: Registering global F4 hotkey
+2025-04-16 12:13:38.895: Global F4 hotkey registered successfully
+2025-04-16 12:13:38.939: Window_Loaded starting
+2025-04-16 12:13:38.939: Checking for interception.dll
+2025-04-16 12:13:38.939: Looking for DLL at: C:\Users\nawfle\Documents\zxma one - Copy\bin\Debug\net472\interception.dll
+2025-04-16 12:13:38.940: interception.dll found
+2025-04-16 12:13:38.940: Initializing drivers
+2025-04-16 12:13:38.952: InitializeDrivers starting
+2025-04-16 12:13:38.960: Driver initialization successful
+2025-04-16 12:13:38.960: Drivers initialized successfully
+2025-04-16 12:13:38.990: Mapper created
+2025-04-16 12:13:38.990: Loading configuration
+2025-04-16 12:13:38.993: Configuration loaded
+2025-04-16 12:13:38.998: Window_Loaded completed successfully
+2025-04-16 12:13:39.099: MainWindow created and shown
+2025-04-16 12:13:40.771: Global F4 hotkey detected
+2025-04-16 12:13:40.772: Toggling mapper state via global hotkey
+2025-04-16 12:13:40.772: Mapper functionality enabled
+2025-04-16 12:13:41.067: Global F4 hotkey detected
+2025-04-16 12:13:41.067: Toggling mapper state via global hotkey
+2025-04-16 12:13:41.068: Mapper functionality disabled
+2025-04-16 12:13:42.125: Auto-loading all configurations...
+2025-04-16 12:13:42.126: All configurations loaded successfully
+2025-04-16 12:13:46.798: Auto-saving all configurations...
+2025-04-16 12:13:46.801: All configurations saved successfully
+2025-04-16 12:13:48.433: OnExit called
+2025-08-10 16:34:49.248: Application starting...
+2025-08-10 16:34:49.251: Event handlers registered
+2025-08-10 16:34:49.256: OnStartup called
+2025-08-10 16:34:49.256: No other instance found. Continuing startup.
+2025-08-10 16:34:49.261: MainWindow constructor starting
+2025-08-10 16:34:49.262: Calling InitializeComponent
+2025-08-10 16:34:49.403: InitializeComponent completed
+2025-08-10 16:34:49.403: Setting up KeyDown handler
+2025-08-10 16:34:49.406: Setting up key mappings
+2025-08-10 16:34:49.417: MainWindow constructor completed successfully
+2025-08-10 16:34:49.495: Registering global F4 hotkey
+2025-08-10 16:34:49.498: Global F4 hotkey registered successfully
+2025-08-10 16:34:49.564: Window_Loaded starting
+2025-08-10 16:34:49.565: Checking for interception.dll
+2025-08-10 16:34:49.567: Looking for DLL at: C:\Users\nawfle\Pictures\Camera Roll\zxma one - Copy\bin\Debug\net472\interception.dll
+2025-08-10 16:34:49.568: interception.dll found
+2025-08-10 16:34:49.570: Initializing drivers
+2025-08-10 16:34:49.583: InitializeDrivers starting
+2025-08-10 16:34:49.601: Driver initialization successful
+2025-08-10 16:34:49.602: Drivers initialized successfully
+2025-08-10 16:34:49.632: Mapper created
+2025-08-10 16:34:49.632: Loading configuration
+2025-08-10 16:34:49.644: Configuration loaded
+2025-08-10 16:34:49.662: Window_Loaded completed successfully
+2025-08-10 16:34:49.672: MainWindow created and shown
+2025-08-10 16:34:50.995: Global F4 hotkey detected
+2025-08-10 16:34:50.996: Toggling mapper state via global hotkey
+2025-08-10 16:34:50.999: Mapper functionality enabled
+2025-08-10 16:34:51.226: Global F4 hotkey detected
+2025-08-10 16:34:51.226: Toggling mapper state via global hotkey
+2025-08-10 16:34:51.232: Mapper functionality disabled
+2025-08-10 16:34:56.067: Opening links...
+2025-08-10 16:34:56.248: Links opened successfully
+2025-08-10 16:34:56.249: Auto-loading all configurations...
+2025-08-10 16:34:56.254: All configurations loaded successfully
+2025-08-10 16:36:05.059: Global F4 hotkey detected
+2025-08-10 16:36:05.294: Toggling mapper state via global hotkey
+2025-08-10 16:36:06.124: Mapper functionality enabled
+2025-08-10 16:36:11.484: Global F4 hotkey detected
+2025-08-10 16:36:11.487: Toggling mapper state via global hotkey
+2025-08-10 16:36:17.657: Mapper functionality disabled
+2025-08-10 16:36:17.663: Global F4 hotkey detected
+2025-08-10 16:36:17.664: Toggling mapper state via global hotkey
+2025-08-10 16:36:18.022: Mapper functionality enabled
